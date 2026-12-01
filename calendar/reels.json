@@ -1222,6 +1222,30 @@
   "approved": "Kainaat 2026-11-28 in chat: \"these are perfect\", schedule the next three days after the Yak Chew run, same 19:00 IST slot on global and India."
  },
  {
+  "date": "2026-12-02",
+  "type": "reel",
+  "series": "Auyon: Ayurveda history",
+  "reel": "older-than-medicine-v3",
+  "title": "Older than most medicine (Auyon, Take A v3)",
+  "status": "READY",
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "times_ist": {
+   "ayurpetofficial": "09:00"
+  },
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-02_older-than-medicine_v3.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-02_older-than-medicine_v3_cover.jpg",
+  "collaborators": [],
+  "user_tags": [],
+  "captions": {
+   "ayurpetofficial": "India was writing down animal medicine more than 2,000 years ago.\n\nThe Shalihotra Samhita is one of the oldest known texts on caring for animals: how to read the signs of illness, which herbs to use, even surgery. Emperor Ashoka's second rock edict talks about medical care for animals, not just for people.\n\nThen we forgot it. We went back to it for AyurPet.\n\nPart 2 is next: one rule from the Samhita that every dog parent can use today. Follow so you don't miss it.\n\nThe paintings in this reel are AI-made, in the style of old Indian manuscripts.\n\n#AyurPet #AyurvedaForPets #DogParentsIndia #DogsOfIndia #Ayurveda #IndianHistory #DogHealth"
+  },
+  "note": "Karan asked 2 Dec 00:40 IST: post at 9am on the India page. 09:00 is not a slot of the main reel routine (07/13/19), so a one-off routine posts it. Stills are AI paintings (Nano Banana in Flow); the caption says so and the AI-info toggle must be set in the app if the API cannot."
+ },
+ {
   "date": "2026-12-03",
   "type": "reel",
   "series": "Teeth Files",
