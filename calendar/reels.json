@@ -603,12 +603,12 @@
   "note": "Moved 20 Nov to 21 Nov 07:00 IST on 19 Nov: Karan, \"Yes, move the others\" (GTA 6 carousel is the only 20 Nov post)."
  },
  {
-  "date": "2026-11-22",
+  "date": "2026-12-02",
   "type": "reel",
   "series": "Amanda Ree x AyurPet",
   "reel": "12",
   "title": "Where older dogs hold pain (lower back massage)",
-  "status": "HOLD: new Amanda reel, needs Karan's written OK. Set READY only after his yes.",
+  "status": "READY",
   "times_ist": {
    "ayurpet_global": "07:00"
   },
@@ -630,7 +630,8 @@
   },
   "edit_check": "PASS 2026-11-19: v2 (her close re-framed on the Violet line, spine tag moved off the step label), 1 fps frames checked end to end, cold open, captions lower third, no text on her face, burned-in source captions cropped out, lip-sync guard OK, designed cover, end card handle per account, -14.0 LUFS, peak -1.5",
   "source": "mm2 (Mindful Moments 2, basic canine massage); spec library/amanda/edits/12_hips.py in care-rgb/ayurpet-reels",
-  "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes."
+  "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes.",
+  "approved": "Karan 2026-12-01 in chat: \"just schedule the previous edits - 3 of them - schedule it as it is tomorrow and alternate days\""
  },
  {
   "date": "2026-11-23",
@@ -663,12 +664,12 @@
   "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes."
  },
  {
-  "date": "2026-11-24",
+  "date": "2026-12-04",
   "type": "reel",
   "series": "Amanda Ree x AyurPet",
   "reel": "14",
   "title": "When your dog freezes",
-  "status": "HOLD: new Amanda reel, needs Karan's written OK. Set READY only after his yes.",
+  "status": "READY",
   "times_ist": {
    "ayurpet_global": "07:00"
   },
@@ -690,17 +691,18 @@
   },
   "edit_check": "PASS 2026-11-19: v2 (yellow wipe and burned-in mm8 captions cropped out), 1 fps frames checked end to end, cold open, captions lower third, lip-sync guard OK, designed cover (boxer still), end card handle per account, -14.0 LUFS, peak -2.8",
   "source": "mm8 (Mindful Moments 8, stress cues); spec library/amanda/edits/14_freezing.py in care-rgb/ayurpet-reels",
-  "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes."
+  "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes.",
+  "approved": "Karan 2026-12-01 in chat: \"just schedule the previous edits - 3 of them - schedule it as it is tomorrow and alternate days\""
  },
  {
-  "date": "2026-11-26",
+  "date": "2026-12-06",
   "type": "reel",
   "series": "Amanda Ree x AyurPet",
   "reel": "13",
   "title": "When not to massage your dog",
-  "status": "HOLD: new Amanda reel, needs Karan's written OK. Set READY only after his yes.",
+  "status": "READY",
   "times_ist": {
-   "ayurpet_global": "07:00"
+   "ayurpet_global": "19:00"
   },
   "accounts": [
    "ayurpet_global"
@@ -720,7 +722,8 @@
   },
   "edit_check": "PASS 2026-11-19: v1, 1 fps frames checked end to end, cold open, checklist on her torso (clear of her face), captions lower third, designed cover, end card handle per account, -14.0 LUFS, peak -1.5",
   "source": "mm2 (Mindful Moments 2, basic canine massage); spec library/amanda/edits/13_notfor.py in care-rgb/ayurpet-reels",
-  "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes."
+  "note": "Added 19 Nov 2026 by the Amanda restart session. Preview sent to Karan in chat; nothing posts until he says yes.",
+  "approved": "Karan 2026-12-01 in chat: \"just schedule the previous edits - 3 of them - schedule it as it is tomorrow and alternate days\""
  },
  {
   "date": "2026-11-27",
