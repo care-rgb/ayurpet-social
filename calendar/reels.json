@@ -1502,5 +1502,341 @@
   "scheduled_by": "cloud one-off trig_013JUNFXHwXVKxm9pKt9ibVG",
   "source": "Drive 1e7SKtbUA50_pGpSyUOubuF-Kgm1pBi4j (IMG_3605.MOV, Karan's link)",
   "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'For the next five days, put one of these reels as a trial reel in India ayurpet account.' 21:00 IST keeps it 2 h clear of the 19:00 regular India post. Status is not READY on purpose so the Reel Post routine skips it. Posted with the reel's own audio (trending IG audio cannot be added by API). Shows the theayurpet.store page with AED prices for about 2 s."
+ },
+ {
+  "date": "2026-12-03",
+  "type": "reel",
+  "series": "Trial reels Dec (India Yak)",
+  "reel": "trial-in_yak-leather-shihtzu",
+  "title": "Yak Chew vs rawhide, hook: Would you chew leather? (Shih Tzu)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpetofficial": "12:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-03_trial_in_yak-leather-shihtzu.mp4"
+  },
+  "captions": {
+   "ayurpetofficial": "Would you chew leather? Your dog does. Every day. 🐾\n\nMost rawhide is leftover leather from factories, treated with chemicals. It swells inside the stomach and can block the gut.\n\nOur Himalayan Yak Cheese Chews are just milk, hardened into a long-lasting chew. 100% veg, high protein, and they keep a dog busy for hours.\n\nShare this with someone still buying rawhide 👇\n\n#AyurPet #YakChew #NoRawhide #DogsOfIndia #DogTreats"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01XdWXqjvjV8wB9Ete9r1LG5",
+  "source": "Karan's Drive files, job 1 (India Yak chew trial 1/4)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'Yes, post as is' (Yak chew files 2, 3, 4, 6) and 'Post it silent' (GSD file 9). 12:00 IST so it never stacks with the 21:00 India trials or the 19:00 regular post. India only: Indian homes and an Indian factory. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-03",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_joint-gsd-silent-killer",
+  "title": "Joint pain is a silent killer in German Shepherds (silent, on-screen text)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "22:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-03_trial_gl_joint-gsd-silent-killer.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Joint pain is a silent killer in German Shepherds. 🐾\n\nThey hide it well. Slower on the stairs, stiff after naps, a little less eager on walks. By the time you notice, it has been there for a while.\n\nOur vet approved joint drops blend 12+ herbs and actives to help them walk better and stay comfortable.\n\nIf your dog is limping or in pain, see your vet first.\n\n#AyurPet #AyurvedaForPets #GermanShepherd #DogJointHealth #SeniorDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01QqbeWcp4B8JbVazP3hofhw",
+  "source": "Karan's Drive files, job 1 (Global trial reel 1/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'Yes, post as is' (Yak chew files 2, 3, 4, 6) and 'Post it silent' (GSD file 9). Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Source file has no audio track; posts silent with on-screen text."
+ },
+ {
+  "date": "2026-12-04",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_goodgut-hank",
+  "title": "GoodGut+ Hank would chew his paws",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "09:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-04_trial_gl_goodgut-hank.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Day after day, Hank would chew his paws and itch. 🐾\n\nSeasonal allergies had taken over his life. His owner tried everything, then added a few GoodGut+ drops to his food. Within a week, the paw licking had calmed down.\n\nItchy skin often starts in the gut. If it's severe, talk to your vet too.\n\nTag someone whose dog won't stop licking 👇\n\n#AyurPet #GoodGut #DogAllergies #ItchyDog #GermanShepherd"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01QLm6NLxJ78FvKwuMFJ22rf",
+  "source": "Karan's Drive files, job 3 (Global trial reel 2/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'And these, as trial reels on the Instagram iPad global page.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-04",
+  "type": "reel",
+  "series": "Trial reels Dec (India Yak)",
+  "reel": "trial-in_yak-surgery-lab",
+  "title": "Yak Chew vs rawhide, hook: This bone can end in surgery (Lab)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpetofficial": "12:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-04_trial_in_yak-surgery-lab.mp4"
+  },
+  "captions": {
+   "ayurpetofficial": "This \"bone\" can end in surgery. 🚨\n\nRawhide softens, swells and gets swallowed in chunks. A swallowed chunk can block the gut and need surgery.\n\nSwitch to a chew made of milk: AyurPet Himalayan Yak Cheese Chews. Hard enough to last for hours, safe to digest.\n\nShare this with someone still buying rawhide 👇\n\n#AyurPet #YakChew #NoRawhide #DogsOfIndia #DogHealth"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01M98dn7rrPxNaD8wdKW2fA1",
+  "source": "Karan's Drive files, job 1 (India Yak chew trial 2/4)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'Yes, post as is' (Yak chew files 2, 3, 4, 6) and 'Post it silent' (GSD file 9). 12:00 IST so it never stacks with the 21:00 India trials or the 19:00 regular post. India only: Indian homes and an Indian factory. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-04",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_coolcalm-brutally-honest",
+  "title": "CoolCalm+ let me be brutally honest",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "22:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-04_trial_gl_coolcalm-brutally-honest.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "If your dog panics every time a door slams, this one's for you. 🐾\n\nThunder, fireworks, the car, being left alone. CoolCalm+ is a daily calming drop with ashwagandha and L-theanine. Calmer, not drowsy, still fully themselves.\n\nIf your dog's anxiety is severe, talk to your vet too.\n\nTag the friend whose dog needs this 👇\n\n#AyurPet #CoolCalm #AnxiousDog #DogAnxiety #CalmDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01KnzsJqQEgakBZ11ySXiK7N",
+  "source": "Karan's Drive files, job 3 (Global trial reel 3/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'And these, as trial reels on the Instagram iPad global page.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Veo watermark visible. Likely the reel Karan described as 'barks at every little thing, the door'."
+ },
+ {
+  "date": "2026-12-05",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_goodgut-refusing-to-eat",
+  "title": "GoodGut+ is your dog suddenly refusing to eat",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "09:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-05_trial_gl_goodgut-refusing-to-eat.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Is your dog suddenly refusing to eat? 🐾\n\nIt might not be mood swings. Paw licking, loose stools and a picky appetite can all point to an unhappy gut.\n\nGoodGut+ prebiotic drops help soothe the stomach and bring back their natural appetite.\n\nIf your dog stops eating for more than a day, see your vet.\n\n#AyurPet #GoodGut #DogGutHealth #PickyEater #HealthyDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01TbXYVAj3RBCJxhHEqGibc3",
+  "source": "Karan's Drive files, job 3 (Global trial reel 4/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'And these, as trial reels on the Instagram iPad global page.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-05",
+  "type": "reel",
+  "series": "Trial reels Dec (India Yak)",
+  "reel": "trial-in_yak-blockage-golden",
+  "title": "Yak Chew vs rawhide, hook: Please don't give this to your dog (Golden)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpetofficial": "12:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-05_trial_in_yak-blockage-golden.mp4"
+  },
+  "captions": {
+   "ayurpetofficial": "Please don't give this to your dog. It can cause intestinal blockage. 🚨\n\nRawhide rolls look harmless. They are processed leather, and once wet they swell inside the gut.\n\nHimalayan Yak Cheese Chews are made from milk, nothing else. 100% veg, high protein, hours of happy chewing.\n\nShare this with someone still buying rawhide 👇\n\n#AyurPet #YakChew #NoRawhide #DogsOfIndia #DogParents"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01RTtGZZaUkrHgiTUQaYSbSa",
+  "source": "Karan's Drive files, job 1 (India Yak chew trial 3/4)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'Yes, post as is' (Yak chew files 2, 3, 4, 6) and 'Post it silent' (GSD file 9). 12:00 IST so it never stacks with the 21:00 India trials or the 19:00 regular post. India only: Indian homes and an Indian factory. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-05",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_coolcalm-top5-separation",
+  "title": "CoolCalm+ top 5 breeds with separation anxiety",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "22:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-05_trial_gl_coolcalm-top5-separation.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Top 5 dog breeds with separation anxiety. Is yours on the list? 🐾\n\nSome breeds were made to be by our side, so being alone is hard for them. A steady routine helps, and so does CoolCalm+, a daily calming drop with brahmi, ashwagandha and L-theanine.\n\nIf your dog's anxiety is severe, talk to your vet too.\n\nTag a friend with a velcro dog 👇\n\n#AyurPet #CoolCalm #SeparationAnxiety #DogAnxiety #VelcroDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01EuCr9r811HdpLfRw5htKW6",
+  "source": "Karan's Drive files, job 3 (Global trial reel 5/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'And these, as trial reels on the Instagram iPad global page.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Western woman on camera, possibly an outside creator; check rights."
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_goodgut-gsd-animated",
+  "title": "GoodGut+ 3 hidden signs (animated GSD)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "09:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-06_trial_gl_goodgut-gsd-animated.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "3 hidden signs your dog's gut needs help. 🐾\n\nConstant scratching, head shaking, licking paws. They often start below the surface, in the gut.\n\nGoodGut+ daily drops with milk thistle and triphala support a healthy gut from the inside. No fighting with pills, just drops in the food bowl.\n\nIf symptoms are severe, see your vet.\n\n#AyurPet #GoodGut #DogGutHealth #ItchyDog #DogParents"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01LVtDt4Jp2t8fwd6htpmLpa",
+  "source": "Karan's Drive files, job 3 (Global trial reel 6/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'And these, as trial reels on the Instagram iPad global page.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Burned caption has the typo 'IREPET'; AI-animated with a Veo watermark. Cancel the trigger before 6 Dec 09:30 IST if this should not run."
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "series": "Trial reels Dec (India Yak)",
+  "reel": "trial-in_yak-leather-golden",
+  "title": "Yak Chew vs rawhide, hook: Would you chew leather? (Golden)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpetofficial": "12:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-06_trial_in_yak-leather-golden.mp4"
+  },
+  "captions": {
+   "ayurpetofficial": "Leather factory leftovers in your dog's treat jar? 🐾\n\nThat's what most rawhide is. It swells inside and can end in a vet visit.\n\nMilk + 6 hours of chewing + joy = AyurPet Himalayan Yak Cheese Chews. 100% veg and high protein.\n\nShare this with someone still buying rawhide 👇\n\n#AyurPet #YakChew #NoRawhide #DogsOfIndia #HappyDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_015oKnmDaSUkJRPDWM19Akpd",
+  "source": "Karan's Drive files, job 1 (India Yak chew trial 4/4)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'Yes, post as is' (Yak chew files 2, 3, 4, 6) and 'Post it silent' (GSD file 9). 12:00 IST so it never stacks with the 21:00 India trials or the 19:00 regular post. India only: Indian homes and an Indian factory. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_goodgut-every-day",
+  "title": "GoodGut+ every day you ignore this",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "22:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-06_trial_gl_goodgut-every-day.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Every day you ignore this, your dog keeps suffering. 🐾\n\nPaw licking, scooting, ear irritation, redness. These are not always skin problems. An unbalanced gut can be the root.\n\nA few GoodGut+ prebiotic drops a day, mixed into food, support digestion and immunity.\n\nIf it's severe, talk to your vet too.\n\n#AyurPet #GoodGut #DogGutHealth #DogHealth #PawLicking"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01QBryLtkjQz5gSG3Fm7C5Fk",
+  "source": "Karan's Drive files, job 4 (Global trial reel 7/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'These also in AyurPet Global.' and 'Duplicate is okay. Some of the have been posted before. But we want to repost them.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it."
+ },
+ {
+  "date": "2026-12-07",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_coolcalm-barking-vet",
+  "title": "CoolCalm+ dog barking all the time (Dr. Ethan Carter)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "09:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-07_trial_gl_coolcalm-barking-vet.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Is your dog barking all the time? 🐾\n\nBarking at every sound is often stress, not bad behaviour. A calmer nervous system means fewer triggers.\n\nCoolCalm+ calming drops with ashwagandha and L-theanine, a few drops in food every day.\n\nIf your dog's anxiety is severe, talk to your vet too.\n\n#AyurPet #CoolCalm #BarkingDog #DogAnxiety #CalmDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_01WGDimvfCgzMaJKm7dPwgri",
+  "source": "Karan's Drive files, job 4 (Global trial reel 8/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'These also in AyurPet Global.' and 'Duplicate is okay. Some of the have been posted before. But we want to repost them.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: 'Dr. Ethan Carter' may be an AI or persona vet. Likely Karan's 'Is your dog stressed? Do they bark' reel."
+ },
+ {
+  "date": "2026-12-07",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_goodgut-scratching-signs",
+  "title": "GoodGut+ scratching, paw licking, there are signs",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "22:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-07_trial_gl_goodgut-scratching-signs.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "Scratching? Paw licking? Your dog's gut may be full of bad bacteria. 🐾\n\nTear stains, itching and an upset stomach can all start in the gut. GoodGut+ is an all natural herbal gut cleanse with milk thistle, triphala and bhumi amla.\n\nIf symptoms are severe, see your vet.\n\n#AyurPet #GoodGut #DogGutHealth #ItchyDog #TearStains"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_014nvmDJ6x5svURGY4adaHpk",
+  "source": "Karan's Drive files, job 4 (Global trial reel 9/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'These also in AyurPet Global.' and 'Duplicate is okay. Some of the have been posted before. But we want to repost them.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Shows the AED store page. Likely Karan's 'gut is filled with bad bacteria' reel."
+ },
+ {
+  "date": "2026-12-08",
+  "type": "reel",
+  "series": "Trial reels Dec (Global)",
+  "reel": "trial-gl_goodgut-shihtzu-red-patch",
+  "title": "GoodGut+ his owner tried everything (Shih Tzu red patches)",
+  "status": "TRIAL-SCHEDULED",
+  "times_ist": {
+   "ayurpet_global": "09:30"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/b42fcb3/reels/2026-12-08_trial_gl_goodgut-shihtzu-red-patch.mp4"
+  },
+  "captions": {
+   "ayurpet_global": "His owner tried everything for those red patches. 🐾\n\nSprays, shampoos, more sprays. The patches kept coming back, because skin trouble often starts in the gut. In 4 weeks on GoodGut+ drops, the red itchy patches healed and his coat came back thicker.\n\nEvery dog is different. If it's severe, see your vet.\n\n#AyurPet #GoodGut #ShihTzu #DogSkinCare #ItchyDog"
+  },
+  "trial": "MANUAL",
+  "scheduled_by": "cloud one-off trig_019xqoZ8PkmZnAT1hrPGQEDq",
+  "source": "Karan's Drive files, job 4 (Global trial reel 10/10)",
+  "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'These also in AyurPet Global.' and 'Duplicate is okay. Some of the have been posted before. But we want to repost them.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Indian home setting (no faces) on global; Karan listed it for global. Repost: the same reel went out as a trial on 2 Dec."
  }
 ]
