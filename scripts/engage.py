@@ -23,8 +23,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig  # token, call(), ACCOUNTS, out(), die()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STATE = os.path.join(ROOT, "engagement", "state.json")
-TARGETS = os.path.join(ROOT, "engagement", "targets.json")
+ENG = os.environ.get("AYURPET_ENGAGEMENT_DIR") or os.path.join(os.path.dirname(ROOT), "ayurpet-engagement")  # outside the repo so a pull never deletes it
+STATE = os.path.join(ENG, "state.json")
+TARGETS = os.path.join(ENG, "targets.json")
 
 
 def load(path, default):

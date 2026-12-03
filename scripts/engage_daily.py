@@ -11,7 +11,7 @@ import argparse, datetime as dt, io, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-ENG = os.path.join(ROOT, "engagement")
+ENG = os.environ.get("AYURPET_ENGAGEMENT_DIR") or os.path.join(os.path.dirname(ROOT), "ayurpet-engagement")  # outside the repo so a pull never deletes it
 PY = sys.executable
 
 
