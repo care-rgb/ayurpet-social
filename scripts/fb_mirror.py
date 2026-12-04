@@ -18,6 +18,7 @@ summary line. Never prints a token.
 """
 import argparse, datetime as dt, glob, http.client, json, os, re, sys, time, urllib.request
 
+sys.dont_write_bytecode = True  # no __pycache__ left behind in the cloud checkout
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig  # noqa: E402  (reuses its Graph API call, accounts and page ids)
 

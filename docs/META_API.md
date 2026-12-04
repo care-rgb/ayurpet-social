@@ -30,12 +30,15 @@ To replace the token: in Business Settings, go to System users, then Revoke toke
 - **media / insights / account-insights:** read posts and their numbers (views, reach, shares (sends), saves, watch time) and the account's new follows and unfollows.
 - **collaborators:** shows a post's collab invite status.
 
+`python3 scripts/fb_mirror.py` copies recent Instagram posts from both accounts to the Facebook page (reels as Reels or Page videos, photos and carousels as photo posts). It skips anything already on the page and any global post whose India twin is live. Add `--publish` to post; `--days` and `--max` set the window and the per-run cap.
+
 Nothing goes live without `--publish`. Without it the tool only checks that Meta accepts and processes the post.
 
 ## Routines that use it
 - AyurPet Reel Post: trig_01DJTJmosQWfCAfBvUgbfaUR
 - AyurPet Carousel Post: trig_01Rrsn91T8VhbbT1rJUDmHhC
 - AyurPet Reel Growth Analyst: trig_01QRgNXcDJV5PctKbApBPggw
+- AyurPet Facebook Mirror: trig_019uS2BXPRV7rCkD5jJnkPSu (10:30, 16:30, 23:30 IST; runs fb_mirror.py, 4 posts a run). In the cloud, reels land as Page videos because the proxy blocks the Reel upload; Facebook still shows them in the page's Reels tab.
 
 If `META_IG_TOKEN` is missing, they post nothing and report FAILED.
 
