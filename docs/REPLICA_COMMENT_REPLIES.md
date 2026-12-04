@@ -36,3 +36,8 @@ US: The checklist: raised bed off the tile, a blanket he can climb out of, the b
 
 ## PUPPY (R8 first night)
 US: First-week checklist: bed next to yours, warm (never hot) bottle in a towel, a soft toy to lean on, a T-shirt you've worn, one quiet 3 a.m. potty trip, a small pen for the day, chews for teething, the same potty spot with praise every time, and lots of naps. First vet visit in week one.
+
+## AYURVEDA (Auyon part 2, posted 4 Dec on both accounts)
+The caption promises our Ayurveda for Pets guide (the $1,000 course, now free). Reply publicly within a day and DM the link. GUIDE LINK NOT SET YET: Karan to share it; until then, reply and collect names.
+US: Sending it over now. Check your DMs for the Ayurveda for Pets guide, it's the full course, free. Start with the gut chapter.
+Hinglish: Bhej diya, DM check karo. Poora Ayurveda for Pets course hai, free. Gut wale chapter se shuru karna.

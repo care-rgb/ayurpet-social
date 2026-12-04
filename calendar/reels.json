@@ -1996,14 +1996,14 @@
   "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Hinglish captions not yet checked by a native speaker. "
  },
  {
-  "date": "2026-12-06",
+  "date": "2026-12-14",
   "type": "reel",
   "series": "Animated replica reels (Dec)",
   "reel": "replica-hug-jealous-us",
   "title": "he's not jealous. he's checking this",
   "status": "READY",
   "times_ist": {
-   "ayurpet_global": "13:00"
+   "ayurpet_global": "19:00"
   },
   "accounts": [
    "ayurpet_global"
@@ -2019,7 +2019,7 @@
   },
   "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
   "source": "~/Documents/claude/ayurpet-social-studio out/replica/R2_us.mp4, branded cover BC-R2-us (src/replica/BrandCover.tsx)",
-  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py).  Moved from 6 Dec 13:00 to 14 Dec 19:00 on 4 Dec (Karan: push the global post for the 6th)."
  },
  {
   "date": "2026-12-07",
@@ -2202,5 +2202,41 @@
   "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
   "source": "~/Documents/claude/ayurpet-social-studio out/replica/R1_us.mp4, branded cover BC-R1-us (src/replica/BrandCover.tsx)",
   "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+ },
+ {
+  "date": "2026-12-04",
+  "type": "reel",
+  "series": "Auyon: Ayurveda history",
+  "reel": "ayurveda-for-pets-p2-v2",
+  "title": "India's 2,300-year-old vet book had one rule",
+  "status": "POSTED",
+  "accounts": [
+   "ayurpetofficial",
+   "ayurpet_global"
+  ],
+  "times_ist": {
+   "ayurpetofficial": "21:33",
+   "ayurpet_global": "21:35"
+  },
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-04_ayurveda-for-pets-p2_v2.mp4",
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-04_ayurveda-for-pets-p2_v2.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-04_ayurveda-for-pets-p2_v2_cover.jpg",
+  "collaborators": [],
+  "user_tags": [],
+  "captions": {
+   "ayurpetofficial": "Your dog's loose stools, itching and paw licking might not be three problems. They might be one.\n\nOver 2,000 years ago the Shalihotra Samhita, India's text on animal care, gave one rule: don't treat what you see, treat what's causing it. It traced a lot of it back to the gut. Modern science calls it the gut-brain axis.\n\nBrahmi, jatamansi and ashwagandha for the dog who panics and barks. Turmeric, guduchi and ginger for stiff joints. Turmeric is now one of the most studied anti-inflammatories in the world.\n\nComment AYURVEDA and we'll send you our Ayurveda for Pets guide. It's a $1,000 course we've made free, to support holistic well-being for every pet.\n\nPart 3 is next. Follow so you don't miss it.\n\nThe paintings in this reel are AI-made, in the style of old Indian manuscripts. Talk to your vet before starting any herb.\n\n#AyurPet #AyurvedaForPets #DogParentsIndia #DogsOfIndia #Ayurveda\n",
+   "ayurpet_global": "Your dog's loose stools, itching and paw licking might not be three problems. They might be one.\n\nOver 2,000 years ago the Shalihotra Samhita, India's text on animal care, gave one rule: don't treat what you see, treat what's causing it. It traced a lot of it back to the gut. Modern science calls it the gut-brain axis.\n\nBrahmi, jatamansi and ashwagandha for the dog who panics and barks. Turmeric, guduchi and ginger for stiff joints. Turmeric is now one of the most studied anti-inflammatories in the world.\n\nComment AYURVEDA and we'll send you our Ayurveda for Pets guide. It's a $1,000 course we've made free, to support holistic well-being for every pet.\n\nPart 3 is next. Follow so you don't miss it.\n\nThe paintings in this reel are AI-made, in the style of old Indian manuscripts. Talk to your vet before starting any herb.\n\n#AyurPet #AyurvedaForPets #DogHealth #Ayurveda #DogParents\n"
+  },
+  "media_ids": {
+   "ayurpetofficial": "18121564676086216",
+   "ayurpet_global": "18135591598856287"
+  },
+  "permalinks": {
+   "ayurpetofficial": "https://www.instagram.com/reel/DgiFpJkiusL/",
+   "ayurpet_global": "https://www.instagram.com/reel/DgiF2JOtLDL/"
+  },
+  "note": "Posted by hand on 4 Dec at Karan's ask. Comment AYURVEDA CTA: team replies with the Ayurveda for Pets guide link (no auto-DM)."
  }
 ]
