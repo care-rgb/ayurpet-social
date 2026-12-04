@@ -1838,5 +1838,369 @@
   "scheduled_by": "cloud one-off trig_019xqoZ8PkmZnAT1hrPGQEDq",
   "source": "Karan's Drive files, job 4 (Global trial reel 10/10)",
   "note": "Trial reel (shown to non-followers first, graduation MANUAL). Karan, 2 Dec: 'These also in AyurPet Global.' and 'Duplicate is okay. Some of the have been posted before. But we want to repost them.' Global trial slots are 09:30 and 22:30 IST, at most 2 a day. Status is not READY on purpose so the Reel Post routine skips it. Flag: Indian home setting (no faces) on global; Karan listed it for global. Repost: the same reel went out as a trial on 2 Dec."
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-hug-jealous-hi",
+  "title": "he's not jealous. he's checking this",
+  "status": "READY",
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-06_replica-hug-jealous_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-06_replica-hug-jealous_hi_cover.jpg",
+  "captions": {
+   "ayurpetofficial": "Aap kisi ko hug karte ho aur woh beech mein ghus jaata hai? 🐾\n\nJealousy nahi hai. 2014 ki UC San Diego study mein zyada tar dogs beech mein aa gaye jab owner toy dog ko pet kar raha tha. Woh bas check kar raha hai ki woh abhi bhi aapka hai.\n\nComment karo HUG, hum guide bhejenge.\n\nAyurPet. Ayurveda for pets.\n#dogsofindia #doglovers #dogbehaviour #dogparents #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R2_hi.mp4, branded cover BC-R2-hi (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Hinglish captions not yet checked by a native speaker. "
+ },
+ {
+  "date": "2026-12-07",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-shoe-chew-hi",
+  "title": "he chews your shoes because of you",
+  "status": "READY",
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-07_replica-shoe-chew_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-07_replica-shoe-chew_hi_cover.jpg",
+  "captions": {
+   "ayurpetofficial": "Aapki chappal woh aapki wajah se chabata hai. 🩴\n\nHar baar peeche bhaagoge, woh naya game seekhega. Puppies 6 mahine tak daant aane pe chabate hain, adult dogs bore hokar. Fix hai trade: chappal chhode, toh lamba chalne wala chew mile. Hamare chews bio mein hain.\n\nComment karo CHEW, safe chews ki list ke liye.\n\nAyurPet. Ayurveda for pets.\n#dogsofindia #puppytraining #dogchews #puppylife #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R5_hi.mp4, branded cover BC-R5-hi (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Hinglish captions not yet checked by a native speaker. "
+ },
+ {
+  "date": "2026-12-08",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-mudhol-hound-hi",
+  "title": "india's army dog you've never seen",
+  "status": "READY",
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-08_replica-mudhol-hound_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-08_replica-mudhol-hound_hi_cover.jpg",
+  "captions": {
+   "ayurpetofficial": "Indian Army inhe train karti hai, aur zyada tar Indians ne ek bhi nahi dekha.\n\nMudhol Hound, North Karnataka ka sighthound. 2005 mein India Post ka stamp, aur Meerut mein Army ki veterinary corps mein training.\n\nWheel agli kis Indian breed pe ruke? Comments mein batao.\n\nAyurPet. Ayurveda for pets.\n#mudholhound #indianbreeds #desidogs #dogsofindia #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R6_hi.mp4, branded cover BC-R6-hi (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Hinglish captions not yet checked by a native speaker. "
+ },
+ {
+  "date": "2026-12-09",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-guilty-face-hi",
+  "title": "that guilty face? he's not sorry",
+  "status": "READY",
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-09_replica-guilty-face_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-09_replica-guilty-face_hi_cover.jpg",
+  "captions": {
+   "ayurpetofficial": "Woh guilty face? Woh sorry nahi hai.\n\n2009 ki ek study mein sabse guilty faces un dogs ke the jinhone kuch kiya hi nahi tha. Woh look daant ke baad aata hai, galti ke baad nahi. Matlab hai, please shaant ho jao.\n\nComment karo CALM, guide bhejenge. Aur usse bhejo jiska dog yahi face banata hai.\n\nAyurPet. Ayurveda for pets.\n#dogsofindia #dogbehaviour #dogtraining #doglovers #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R4_hi.mp4, branded cover BC-R4-hi (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Topic repeats the Field Notes reel posted earlier this week; placed last on purpose. Hinglish captions not yet checked by a native speaker. "
+ },
+ {
+  "date": "2026-12-10",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-age-31-hi",
+  "title": "your 1 year old dog is actually 31",
+  "status": "READY",
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-10_replica-age-31_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-10_replica-age-31_hi_cover.jpg",
+  "captions": {
+   "ayurpetofficial": "Aapka 1 saal ka dog 7 ka nahi, 31 ka hai.\n\nTimes 7 wala rule myth hai. 2020 ki UC San Diego DNA study ke hisaab se dogs pehle tez boodhe hote hain, phir slow. 2 pe 42, 7 pe 62, 12 pe 71.\n\nComment mein apne dog ki age likho, hum uski human age reply karenge.\n\nAyurPet. Ayurveda for pets.\n#dogsofindia #dogage #seniordog #dogfacts #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R3_hi.mp4, branded cover BC-R3-hi (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Topic repeats the Field Notes reel posted earlier this week; placed last on purpose. Hinglish captions not yet checked by a native speaker. "
+ },
+ {
+  "date": "2026-12-11",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-chocolate-sos-hi",
+  "title": "dog ate chocolate? do these 5 things",
+  "status": "HOLD: vet read pending (toxic food steps). Set READY once a vet signs off.",
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-11_replica-chocolate-sos_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-11_replica-chocolate-sos_hi_cover.jpg",
+  "captions": {
+   "ayurpetofficial": "Agar aapke dog ne abhi chocolate kha li, toh kya karoge? Save karo.\n\nUse roko, check karo kya aur kitna khaya (wrapper rakho), aur turant vet ko call karo, chahe woh theek dikhe. Ghar pe ulti mat karwao jab tak vet na bole. Kuch cheezein ghanton baad asar karti hain.\n\nComment karo SAFE, poori list bhejenge.\n\nAyurPet. Ayurveda for pets.\n#dogsofindia #dogsafety #weddingseason #dogparents #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R1_hi.mp4, branded cover BC-R1-hi (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Hinglish captions not yet checked by a native speaker. "
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-hug-jealous-us",
+  "title": "he's not jealous. he's checking this",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "13:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-06_replica-hug-jealous_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-06_replica-hug-jealous_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "Every time you hug someone, he squeezes into the middle. 🐾\n\nIt looks like jealousy. In a 2014 UC San Diego study, most dogs pushed in when their owner petted a toy dog, far less when the owner just read a book. He's checking he still belongs.\n\nComment HUG and we'll reply with our body language guide.\n\nAyurPet. Ayurveda for pets.\n#dogbehavior #doglovers #dogparents #dogsofinstagram #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R2_us.mp4, branded cover BC-R2-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+ },
+ {
+  "date": "2026-12-07",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-shoe-chew-us",
+  "title": "he chews your shoes because of you",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-07_replica-shoe-chew_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-07_replica-shoe-chew_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "He chews your shoes because of you. 👟\n\nEvery chase teaches him a new game. Puppies chew while adult teeth come in, until about 6 months. Adults chew when bored. The fix is a trade: a chew that lasts, the moment he drops the shoe. Ours are in the bio.\n\nComment CHEW for our list of safe chews.\n\nAyurPet. Ayurveda for pets.\n#puppytraining #dogchews #puppylife #dogsofinstagram #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R5_us.mp4, branded cover BC-R5-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+ },
+ {
+  "date": "2026-12-08",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-mudhol-hound-us",
+  "title": "india's army dog you've never seen",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-08_replica-mudhol-hound_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-08_replica-mudhol-hound_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "India's Army trains this dog, and most of the world has never seen one.\n\nThe Mudhol Hound, a sighthound from North Karnataka. On an India Post stamp in 2005, and trained at the Army's veterinary corps in Meerut.\n\nWhich breed should the wheel land on next? Tell us below.\n\nAyurPet. Ayurveda for pets.\n#mudholhound #indianbreeds #sighthound #dogbreeds #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R6_us.mp4, branded cover BC-R6-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+ },
+ {
+  "date": "2026-12-09",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-winter-corner-us",
+  "title": "build your old dog a winter corner",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-09_replica-winter-corner_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-09_replica-winter-corner_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "If your old dog sleeps on the cold floor, build him this.\n\nA raised bed, a blanket he can leave, the inside wall, water close, a small lamp, and the one everyone skips: a grip path of rubber-backed mats. Stiff every morning? That's a vet visit, not old age.\n\nComment WINTER for the full checklist.\n\nAyurPet. Ayurveda for pets.\n#seniordog #olddog #winterdogcare #dogsofinstagram #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R7_us.mp4, branded cover BC-R7-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+ },
+ {
+  "date": "2026-12-10",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-puppy-first-night-us",
+  "title": "your puppy's first night, sorted",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-10_replica-puppy-first-night_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-10_replica-puppy-first-night_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "Your puppy cried all night. Here's why, and the fix.\n\nLast night he slept in a pile with his litter. Put his bed next to yours, a warm (never hot) bottle in a towel, a T-shirt you've worn, one quiet 3 a.m. trip, and lots of naps.\n\nComment PUPPY for the first-week checklist.\n\nAyurPet. Ayurveda for pets.\n#newpuppy #puppytips #puppytraining #puppylove #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R8_us.mp4, branded cover BC-R8-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
+ },
+ {
+  "date": "2026-12-11",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-guilty-face-us",
+  "title": "that guilty face? he's not sorry",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-11_replica-guilty-face_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-11_replica-guilty-face_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "That guilty face? He's not sorry.\n\nIn a 2009 study, the guiltiest looks came from dogs who did nothing wrong. The look follows the scolding, not the crime. Big eyes and a lip lick mean please calm down.\n\nComment CALM for our guide to his face. Send this to someone whose dog does this.\n\nAyurPet. Ayurveda for pets.\n#dogbehavior #guiltydog #dogtraining #dogsofinstagram #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R4_us.mp4, branded cover BC-R4-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Topic repeats the Field Notes reel posted earlier this week; placed last on purpose. "
+ },
+ {
+  "date": "2026-12-12",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-age-31-us",
+  "title": "your 1 year old dog is actually 31",
+  "status": "READY",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-12_replica-age-31_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-12_replica-age-31_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "Your 1 year old dog isn't 7. He's about 31.\n\nThe times-seven rule is a myth. A 2020 UC San Diego DNA study found dogs age fast early, then slow down. At 2 he's about 42, at 7 about 62, at 12 about 71.\n\nComment your dog's age and we'll reply with his human age.\n\nAyurPet. Ayurveda for pets.\n#dogage #seniordog #dogfacts #dogsofinstagram #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R3_us.mp4, branded cover BC-R3-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). Topic repeats the Field Notes reel posted earlier this week; placed last on purpose. "
+ },
+ {
+  "date": "2026-12-13",
+  "type": "reel",
+  "series": "Animated replica reels (Dec)",
+  "reel": "replica-chocolate-sos-us",
+  "title": "dog ate chocolate? do these 5 things",
+  "status": "HOLD: vet read pending (toxic food steps). Set READY once a vet signs off.",
+  "times_ist": {
+   "ayurpet_global": "19:00"
+  },
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "collaborators": [],
+  "user_tags": [],
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-13_replica-chocolate-sos_us.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-13_replica-chocolate-sos_us_cover.jpg",
+  "captions": {
+   "ayurpet_global": "If your dog ate chocolate right now, would you know what to do? Save this.\n\nStop him, check what and how much (keep the wrapper), and call your vet or a pet poison hotline even if he seems fine. Don't make him vomit at home unless the vet tells you to. Some foods act hours later.\n\nComment SAFE for the full list.\n\nAyurPet. Ayurveda for pets.\n#dogsafety #holidaydogs #dogparents #dogsofinstagram #ayurpet"
+  },
+  "approved": "Karan 4 Dec 2026 in chat: 'From the Sunday start posting one a day ... on both the social accounts' (social is team-owned, 23 Nov).",
+  "source": "~/Documents/claude/ayurpet-social-studio out/replica/R1_us.mp4, branded cover BC-R1-us (src/replica/BrandCover.tsx)",
+  "note": "Animated replica reel, ElevenLabs VO, -14 LUFS. Comment keyword replies: docs/REPLICA_COMMENT_REPLIES.md (team replies via engage.py). "
  }
 ]
