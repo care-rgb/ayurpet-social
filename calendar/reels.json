@@ -2387,5 +2387,33 @@
   "media_id": "17983444584157235",
   "permalink": "https://www.instagram.com/reel/DhBBczJhv0e/",
   "posted_at": "2026-12-16T21:53:25+05:30"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "reel",
+  "series": "Auyon: Ayurveda history",
+  "reel": "ayurveda-for-pets-p3-v2",
+  "title": "India had dog doctors 2,300 years ago (Auyon, Part 3 v2, 44.8 s)",
+  "status": "READY",
+  "accounts": [
+   "ayurpetofficial",
+   "ayurpet_global"
+  ],
+  "times_ist": {
+   "ayurpetofficial": "19:19",
+   "ayurpet_global": "19:19"
+  },
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-17_ayurveda-for-pets-p3_v2.mp4",
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-17_ayurveda-for-pets-p3_v2.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/main/reels/2026-12-17_ayurveda-for-pets-p3_v2_cover.jpg",
+  "collaborators": [],
+  "user_tags": [],
+  "captions": {
+   "ayurpetofficial": "India had dog doctors 2,300 years ago. Try finding one near you today.\n\nThe Shalihotra Samhita is the book they left us. Most pet parents have never heard of it.\n\nWe went back to it and made it fit a normal day. Drops. A few on dinner, no tablet to hide, no fight at the bowl.\n\nGoodGut+ for the gut.\nHip-O-Joint+ for the joints.\nCoolCalm+ for the mind.\n\nHow much to give depends on your pet's weight. It's printed on the bottle.\n\nComment AYURVEDA and we'll send you our free Ayurveda for Pets guide.\n\nWhich one does your pet need most: gut, joints or mind?\n\n#AyurPet #AyurvedaForPets #DogParentsIndia #DogsOfIndia #Ayurveda\n",
+   "ayurpet_global": "India had dog doctors 2,300 years ago. Try finding one near you today.\n\nThe Shalihotra Samhita is the book they left us. Most pet parents have never heard of it.\n\nWe went back to it and made it fit a normal day. Drops. A few on dinner, no tablet to hide, no fight at the bowl.\n\nGoodGut+ for the gut.\nHip-O-Joint+ for the joints.\nCoolCalm+ for the mind.\n\nHow much to give depends on your pet's weight. It's printed on the bottle.\n\nComment AYURVEDA and we'll send you our free Ayurveda for Pets guide.\n\nWhich one does your pet need most: gut, joints or mind?\n\n#AyurPet #AyurvedaForPets #DogHealth #Ayurveda #DogParents\n"
+  },
+  "note": "Karan, 16 Dec: schedule for 17 Dec 7:19 pm IST. Posted by a one-off cloud scheduled task, NOT by the 07/13/19 reel routine (19:19 does not match its 19:00 slot). To stop it: set status to HOLD before 19:00 IST. Comment AYURVEDA: team replies with the guide link (no auto-DM)."
  }
 ]
