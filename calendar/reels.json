@@ -2334,5 +2334,33 @@
    "permalink": "https://www.instagram.com/reel/Dgz-YrFhSvh/",
    "posted_at": "2026-12-11 20:16 IST"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "type": "reel",
+  "reel": "think-responsible",
+  "title": "Think. You are responsible. (fresh food vs kibble Shih Tzu, 7.9 s, clip from @soulbicho with Karan's OK)",
+  "status": "POSTED",
+  "accounts": [
+   "ayurpetofficial",
+   "ayurpet_global"
+  ],
+  "video": "reels/2026-12-15_think-responsible.mp4",
+  "cover": "reels/2026-12-15_think-responsible_cover.jpg",
+  "captions_files": {
+   "ayurpetofficial": "calendar/captions/2026-12-15_think-responsible_in.txt",
+   "ayurpet_global": "calendar/captions/2026-12-15_think-responsible_gl.txt"
+  },
+  "note": "Karan, 16 Dec: post both now with the clip's own sound. Posted via ig.py using commit-pinned raw URLs (57a323a).",
+  "posted_global": {
+   "media_id": "18505454476105236",
+   "permalink": "https://www.instagram.com/reel/Dg__clktu4l/",
+   "posted_at": "2026-12-16 12:16 IST"
+  },
+  "posted_india": {
+   "media_id": "17930509824449711",
+   "permalink": "https://www.instagram.com/reel/Dg__isrpIKJ/",
+   "posted_at": "2026-12-16 12:17 IST"
+  }
  }
 ]
