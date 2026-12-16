@@ -2362,5 +2362,27 @@
    "permalink": "https://www.instagram.com/reel/Dg__isrpIKJ/",
    "posted_at": "2026-12-16 12:17 IST"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "type": "reel",
+  "series": "Kisne Bola?",
+  "reel": "kisne-bola-ep2",
+  "title": "Kisne Bola? ep 2: kisne bola yeh bone hai? (rawhide, Dadi, Hinglish, 64.9 s)",
+  "status": "SCHEDULED_ONE_OFF",
+  "times_ist": {
+   "ayurpetofficial": "21:07"
+  },
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/331c0d96bf050079410f9e5556a3dddbc63f79aa/reels/2026-12-16_kisne-bola-ep2_hi.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/331c0d96bf050079410f9e5556a3dddbc63f79aa/reels/2026-12-16_kisne-bola-ep2_hi_cover.jpg",
+  "captions_files": {
+   "ayurpetofficial": "calendar/captions/2026-12-16_kisne-bola-ep2_hi.txt"
+  },
+  "note": "Karan, 16 Dec: schedule on the AyurPet official page at 9:07 pm today. Posted by a local one-off scheduled task on Karan's Mac (ayurpet-kisne-bola-ep2-in-2107), not by the reel routine. Source: ayurpet-reels ads/34-kisne-bola-ep2-rawhide v9 (commit 46fefa6). Turn on the AI info label in the IG app after posting."
  }
 ]
