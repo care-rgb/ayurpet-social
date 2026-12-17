@@ -12,6 +12,7 @@ Rules it applies:
   videos and reels, so posts the team already shared to Facebook from the Instagram app are skipped.
 - One copy per piece of content: a @ayurpet_global post is skipped when the calendar shows the same title was
   also posted on @ayurpetofficial (the Page is linked to the India account, so the India version goes up).
+- A calendar entry with "facebook": false is never copied to the Page.
 - Lines that ask people to follow an Instagram handle are dropped from the Facebook text.
 Needs META_IG_TOKEN like ig.py (the cloud environment sets it to 'proxy'). Prints one JSON line per post and a
 summary line. Never prints a token.
@@ -86,6 +87,12 @@ def captions_of(entry):
 
 def norm_title(t):
     return re.sub(r"[^a-z0-9]+", "", (t or "").lower())[:40]
+
+
+def kept_off_facebook(post, calendar):
+    """True when the calendar entry for this post says "facebook": false (Karan wants it on Instagram only)."""
+    k = key(post.get("caption"))
+    return any(e.get("facebook") is False and k in {key(c) for c in captions_of(e) if c} for e in calendar)
 
 
 def india_twin_posted(post, calendar, india_keys):
@@ -197,6 +204,8 @@ def main():
             text = fb_text(p.get("caption"))
             if not key(text):
                 skipped.append({**row, "result": "SKIPPED", "reason": "no caption to match on"})
+            elif kept_off_facebook(p, calendar):
+                skipped.append({**row, "result": "SKIPPED", "reason": "calendar says not on Facebook"})
             elif key(text) in on_fb:
                 skipped.append({**row, "result": "SKIPPED", "reason": "already on Facebook"})
             elif acct == "ayurpet_global" and india_twin_posted(p, calendar, india_keys):

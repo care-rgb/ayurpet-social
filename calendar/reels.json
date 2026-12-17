@@ -2415,5 +2415,29 @@
    "ayurpet_global": "India had dog doctors 2,300 years ago. Try finding one near you today.\n\nThe Shalihotra Samhita is the book they left us. Most pet parents have never heard of it.\n\nWe went back to it and made it fit a normal day. Drops. A few on dinner, no tablet to hide, no fight at the bowl.\n\nGoodGut+ for the gut.\nHip-O-Joint+ for the joints.\nCoolCalm+ for the mind.\n\nHow much to give depends on your pet's weight. It's printed on the bottle.\n\nComment AYURVEDA and we'll send you our free Ayurveda for Pets guide.\n\nWhich one does your pet need most: gut, joints or mind?\n\n#AyurPet #AyurvedaForPets #DogHealth #Ayurveda #DogParents\n"
   },
   "note": "Karan, 16 Dec: schedule for 17 Dec 7:19 pm IST. Posted by a one-off cloud scheduled task, NOT by the 07/13/19 reel routine (19:19 does not match its 19:00 slot). To stop it: set status to HOLD before 19:00 IST. Comment AYURVEDA: team replies with the guide link (no auto-DM)."
+ },
+ {
+  "date": "2026-12-17",
+  "type": "reel",
+  "reel": "he-already-opened-it",
+  "title": "He already opened it (Christmas scent reel, flat animation, 1.2x, 36 s)",
+  "status": "READY",
+  "accounts": [
+   "ayurpet_global"
+  ],
+  "times_ist": {
+   "ayurpet_global": "23:59"
+  },
+  "video_urls": {
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/3978ef34659a920d94f488d4bb79792563518c86/reels/2026-12-17_he-already-opened-it_gl.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/3978ef34659a920d94f488d4bb79792563518c86/reels/2026-12-17_he-already-opened-it_gl_cover.jpg",
+  "collaborators": [],
+  "user_tags": [],
+  "captions": {
+   "ayurpet_global": "He opened it days ago. You just didn't hear any paper rip 🎁\n\nYour dog has already been through everything under that tree, nose first. He knows which box is his, and he still walks past it.\n\nWatch till the end to see what he's really looking for.\n\nSend this to someone whose dog won't leave the tree alone 🎄\n\nThe science, if you like to check:\nScent and the swapped toy: Bräuer & Belger, 2018, Journal of Comparative Psychology\nDogs' brains and familiar scents: Berns, Brooks & Spivak, 2015, Behavioural Processes\nThe Christmas part is our own reading of it.\n\n#dogmom #christmasdog #dogfacts #doglovers #dogbehavior\n"
+  },
+  "facebook": false,
+  "note": "Karan, 17 Dec: post at 11:59 pm IST today, only on @ayurpet_global (facebook false keeps the mirror routine from copying it). Posted by a one-off cloud scheduled task. To stop it: set status to HOLD before 23:55 IST."
  }
 ]
