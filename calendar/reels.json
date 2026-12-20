@@ -2439,5 +2439,39 @@
   },
   "facebook": false,
   "note": "Karan, 17 Dec: post at 11:59 pm IST today, only on @ayurpet_global (facebook false keeps the mirror routine from copying it). Posted by a one-off cloud scheduled task. To stop it: set status to HOLD before 23:55 IST."
+ },
+ {
+  "date": "2026-12-20",
+  "type": "reel",
+  "reel": "one-dog-or-two",
+  "title": "Only have one dog? Second-dog research reel (52.7 s, Karan's footage)",
+  "status": "POSTED",
+  "times_ist": {
+   "ayurpetofficial": "14:18",
+   "ayurpet_global": "14:19"
+  },
+  "accounts": [
+   "ayurpetofficial",
+   "ayurpet_global"
+  ],
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/0d8a1be23ad31350d2de7f859771843ea9650956/reels/second_dog/2026-12-20_one-dog-or-two.mp4",
+   "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/0d8a1be23ad31350d2de7f859771843ea9650956/reels/second_dog/2026-12-20_one-dog-or-two.mp4"
+  },
+  "captions_files": {
+   "ayurpetofficial": "calendar/captions/2026-12-20_one-dog-or-two_in.txt",
+   "ayurpet_global": "calendar/captions/2026-12-20_one-dog-or-two_gl.txt"
+  },
+  "note": "Karan, 20 Dec: post on both pages now. CTA 'comment TWO' promises a DM'd settling-in checklist: someone must reply to those comments.",
+  "posted_india": {
+   "media_id": "18158978920530400",
+   "permalink": "https://www.instagram.com/reel/DhKgl-BO961/",
+   "posted_at": "2026-12-20T14:18:27+05:30"
+  },
+  "posted_global": {
+   "media_id": "18140211154584458",
+   "permalink": "https://www.instagram.com/reel/DhKgrbnqbyD/",
+   "posted_at": "2026-12-20T14:19:11+05:30"
+  }
  }
 ]
