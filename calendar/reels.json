@@ -2584,5 +2584,32 @@
    "ayurpet_global": "India had dog doctors 2,300 years ago. Try finding one near you today.\n\nThe Shalihotra Samhita is the book they left us. Most pet parents have never heard of it.\n\nWe went back to it and made it fit a normal day. Drops. A few on dinner, no tablet to hide, no fight at the bowl.\n\nGoodGut+ for the gut.\nHip-O-Joint+ for the joints.\nCoolCalm+ for the mind.\n\nHow much to give depends on your pet's weight. It's printed on the bottle.\n\nComment AYURVEDA and we'll send you our free Ayurveda for Pets guide.\n\nWhich one does your pet need most: gut, joints or mind?\n\n#AyurPet #AyurvedaForPets #DogHealth #Ayurveda #DogParents\n"
   },
   "note": "Karan, 20 Dec: v2 failed, re-edit and repost today 7:19 pm IST. v3: dog face at frame 0, history line opens, one fixed A-roll framing (no zoom flips), single punch on 'That is AyurPet.', 21 cuts, 33.7 s. Caption unchanged. Posted by one-off cloud scheduled task at 19:19 IST, not the 07/13/19 routine. To stop: set status HOLD before 19:00 IST."
+ },
+ {
+  "date": "2026-12-21",
+  "type": "reel",
+  "reel": "gsd-bathroom-tak",
+  "title": "A1 German Shepherd bathroom tak (animated explainer, Hindi, 65 s)",
+  "status": "READY",
+  "trial": "SS_PERFORMANCE",
+  "accounts": [
+   "ayurpetofficial"
+  ],
+  "times_ist": {
+   "ayurpetofficial": "13:00"
+  },
+  "video_urls": {
+   "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/30f21a905962eb365ba3cf101e22c27b9ea4df2b/reels/a1/2026-12-21_gsd-bathroom-tak.mp4"
+  },
+  "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/30f21a905962eb365ba3cf101e22c27b9ea4df2b/reels/a1/2026-12-21_gsd-bathroom-tak_cover.jpg",
+  "collaborators": [],
+  "user_tags": [],
+  "captions_files": {
+   "ayurpetofficial": "calendar/captions/2026-12-21_gsd-bathroom-tak_in.txt"
+  },
+  "captions": {
+   "ayurpetofficial": "German Shepherd bathroom tak peeche aata hai? Woh chipku nahi hai 🐕\n\n1899 mein yeh breed bhedon ke jhund pe nazar rakhne ke liye bani thi. Aaj uska jhund aap ho. Aur jab woh apna poora wazan aapke pairon pe daal de, toh samajh lena.\n\nYeh reel us dost ko bhejo jo apne GSD ko chipku bolta hai 👇\nAgla breed kaunsa? Comment mein likho.\n\n#germanshepherd #gsd #dogsofindia #germanshepherdindia #ayurpet"
+  },
+  "note": "Karan, 20 Dec: trial reels one a day for 3 days (A1, B1, B2). Animated; AI voice (ElevenLabs, Karan's A1 exception). Sources: breed founded 1899 (SV, von Stephanitz); oxytocin gaze loop Nagasawa et al., Science, 2015."
  }
 ]
