@@ -2853,7 +2853,7 @@
  },
  {
   "day": 1,
-  "date": "2026-11-18",
+  "date": "2026-12-21",
   "post_time_ist": "19:00",
   "title": "Is he cold? Watch for these 6.",
   "kind": "feed",
@@ -2892,8 +2892,8 @@
    "AKC: how cold is too cold for dogs",
    "PDSA: caring for your dog in cold weather"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A brown-and-white indie dog resting on a cotton dhurrie in a sunlit Mumbai flat. Text: Winter in India Is he cold? Watch for these 6. (dog care, AyurPet)",
    "A dog curled up in a round bed in a dim bedroom at night. Text: Shivering is the last sign. Most dogs tell you much earlier, and much more quietly.",
@@ -3012,7 +3012,7 @@
  },
  {
   "day": 2,
-  "date": "2026-11-19",
+  "date": "2026-12-27",
   "post_time_ist": "21:30",
   "title": "Winter walks hide 5 dangers.",
   "kind": "feed",
@@ -3050,8 +3050,8 @@
    "ASPCA Animal Poison Control: antifreeze",
    "PDSA: winter walks"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A Golden Retriever resting on a porch covered in autumn leaves. Text: Cold-weather walks Winter walks hide 5 dangers. (dog care, AyurPet)",
    "A Cocker Spaniel on a lead on an autumn path covered in conkers and leaves. Text: 01 Conkers and acorns. Both can make dogs sick, and conkers can block the gut. Swap them for a treat if he picks one up.",
@@ -3121,7 +3121,7 @@
  },
  {
   "day": 3,
-  "date": "2026-12-02",
+  "date": "2026-12-23",
   "post_time_ist": "21:30",
   "title": "Is he cold? Watch for these 6.",
   "kind": "feed",
@@ -3160,8 +3160,8 @@
    "AKC: how cold is too cold for dogs",
    "PDSA: caring for your dog in cold weather"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts Moved from 20 Nov to 2 Dec on 19 Nov 2026 (Karan: \"Yes, move the others\") so the GTA 6 crew carousel is the only post on 20 Nov.",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts Moved from 20 Nov to 2 Dec on 19 Nov 2026 (Karan: \"Yes, move the others\") so the GTA 6 crew carousel is the only post on 20 Nov. | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A dog curled on its bed in a rainy English kitchen. Text: Winter care Is he cold? Watch for these 6. (dog care, AyurPet)",
    "AyurPet mustard card. Text: Shivering is the last sign. Most dogs tell you much earlier, and much more quietly.",
@@ -3175,7 +3175,7 @@
  },
  {
   "day": 4,
-  "date": "2026-11-21",
+  "date": "2026-12-29",
   "post_time_ist": "19:00",
   "title": "Write these 5 down before the vet.",
   "kind": "feed",
@@ -3209,8 +3209,8 @@
    "ayurpetofficial": "The vet visit is short. Your notes make it count.\n\nWhen it started, what changed, everything he eats, a video of the problem and his vaccine dates. Five lines on your phone.\n\nSave this, and send it to whoever takes him to the vet.\n\n#dogsofindia #dogparentsindia #indiedogs #ayurveda #ayurpet"
   },
   "sources": [],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "An Indian woman vet examining a calm Golden Retriever while its owner watches. Text: Vet visit Write these 5 down before the vet. (dog care, AyurPet)",
    "AyurPet mustard card. Text: The visit is short. Your notes make it count. Most of it goes on questions you can answer before you leave home.",
@@ -3223,7 +3223,7 @@
  },
  {
   "day": 4,
-  "date": "2026-11-21",
+  "date": "2026-12-29",
   "post_time_ist": "21:30",
   "title": "5 dog myths vets wish would die.",
   "kind": "feed",
@@ -3265,8 +3265,8 @@
    "ASPCA Animal Poison Control: garlic and onions",
    "AKC: why dogs eat grass"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A vet gently examining a calm Labrador on a clinic table. Text: Myth vs vet 5 dog myths vets wish would die. (dog care, AyurPet)",
    "A French Bulldog sitting on a towel after a bath. Text: Myth 01 “A warm, dry nose means he's ill.” Not true. Nose temperature and moisture change all day. Check appetite, energy and behaviour instead.",
@@ -3332,7 +3332,7 @@
  },
  {
   "day": 5,
-  "date": "2026-11-22",
+  "date": "2026-12-31",
   "post_time_ist": "21:30",
   "title": "What his sleeping position is telling you.",
   "kind": "feed",
@@ -3372,8 +3372,8 @@
   "sources": [
    "AKC: dog sleeping positions"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A Bernese Mountain Dog lying on an orthopaedic bed. Text: Sleep decoder What his sleeping position is telling you. (dog care, AyurPet)",
    "A Golden Retriever lying flat on its side on a wool rug. Text: 01 The side sleeper. Flat out, legs loose. He feels safe and relaxed. Most deep sleep happens like this.",
@@ -3439,7 +3439,7 @@
  },
  {
   "day": 6,
-  "date": "2026-11-23",
+  "date": "2027-01-04",
   "post_time_ist": "21:30",
   "title": "Old dog, cold mornings? Here's how to help.",
   "kind": "feed",
@@ -3476,8 +3476,8 @@
    "AAHA Senior Care Guidelines",
    "PDSA: caring for an older dog"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A senior Golden Retriever rising slowly from an orthopaedic bed. Text: Senior dogs Old dog, cold mornings? Here's how to help. (dog care, AyurPet)",
    "A grey-muzzled Labrador carefully stepping up low stone steps. Text: Steps and slippery floors are the hard part. Put rugs down, add a ramp for the car or sofa, and let him take steps slowly.",
@@ -3490,7 +3490,7 @@
  },
  {
   "day": 7,
-  "date": "2026-11-24",
+  "date": "2027-01-02",
   "post_time_ist": "19:00",
   "title": "Old dog, cold mornings? Here's how to help.",
   "kind": "feed",
@@ -3525,8 +3525,8 @@
    "AAHA Senior Care Guidelines",
    "PDSA: caring for an older dog"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A senior German Shepherd with a grey muzzle lying on an orthopaedic bed. Text: Senior dogs Old dog, cold mornings? Here's how to help. (dog care, AyurPet)",
    "An Indian couple walking their German Shepherd in a housing-society garden at golden hour. Text: Two short walks beat one long one. Stiff joints warm up slowly in the cold. Go once the sun is up, and let him set the pace.",
@@ -3589,7 +3589,7 @@
  },
  {
   "day": 8,
-  "date": "2026-11-25",
+  "date": "2026-12-25",
   "post_time_ist": "19:00",
   "title": "Smog day? 5 games for indoors.",
   "kind": "feed",
@@ -3623,8 +3623,8 @@
    "ayurpetofficial": "AQI too high for a long walk? Tire his brain instead.\n\nA sniff hunt, the towel roll, a blanket fort, one new trick and a long chew. Ten minutes each.\n\nSave this for the next smog day.\n\n#dogsofindia #dogparentsindia #indiedogs #ayurveda #ayurpet"
   },
   "sources": [],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A teenager building a blanket tent with a dog in the living room. Text: Smog season Smog day? 5 games for indoors. (dog care, AyurPet)",
    "A Beagle sniffing the grass in a park. Text: Why it works Sniffing tires him out like nothing else. Sniffing works his brain hard. A tired brain makes a calm dog, even without a long walk.",
@@ -3688,7 +3688,7 @@
  },
  {
   "day": 9,
-  "date": "2026-11-26",
+  "date": "2026-12-27",
   "post_time_ist": "19:00",
   "title": "Ayurveda's winter habits, for your dog.",
   "kind": "feed",
@@ -3724,8 +3724,8 @@
   "sources": [
    "Ashtanga Hridayam, Sutrasthana 3 (Ritucharya)"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "An Indian woman placing a steel bowl of home-cooked food for her indie dog in the kitchen. Text: Ayurveda for dogs Ayurveda's winter habits, for your dog. (dog care, AyurPet)",
    "Turmeric, ashwagandha root, amla and tulsi on a brass thali. Text: Ayurveda calls this season Hemanta. Cold days, long nights. The texts ask for warm, nourishing food, steady routines and protection from the cold.",
@@ -4013,7 +4013,7 @@
  },
  {
   "day": 11,
-  "date": "2026-11-28",
+  "date": "2026-12-23",
   "post_time_ist": "19:00",
   "title": "5 signs he trusts you completely.",
   "kind": "feed",
@@ -4049,8 +4049,8 @@
   "sources": [
    "AKC: signs your dog trusts you"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A dog lying belly-up on a patterned rug. Text: Dog language 5 signs he trusts you completely. (dog care, AyurPet)",
    "A dog curled up on a shirt left on the floor of an apartment. Text: 01 He sleeps on your clothes when you're out. Your smell is his comfort. That shirt on the floor is a hug while you're gone.",
@@ -4063,7 +4063,7 @@
  },
  {
   "day": 11,
-  "date": "2026-11-28",
+  "date": "2026-12-25",
   "post_time_ist": "21:30",
   "title": "Things dog parents say with a straight face.",
   "kind": "feed",
@@ -4099,8 +4099,8 @@
    "ayurpet_global": "Things dog parents say with a straight face.\n\n'He's not allowed on the sofa.' 'He's already had dinner.' 'He has enough toys.' We've said all of them this week.\n\nWhich one is you? Tag your co-parent.\n\n#dogsofinstagram #dogparents #doglife #ayurveda #ayurpet"
   },
   "sources": [],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A Beagle and a cat sitting side by side at a patio door. Text: Dog parent life Things dog parents say with a straight face. (dog care, AyurPet)",
    "A large dog lying across a white sofa. Text: 01 “He's not allowed on the sofa.” The sofa is now his. You sit on the floor.",
@@ -4114,7 +4114,7 @@
  },
  {
   "day": 12,
-  "date": "2026-11-29",
+  "date": "2026-12-31",
   "post_time_ist": "19:00",
   "title": "Which dog parent are you?",
   "kind": "feed",
@@ -4148,8 +4148,8 @@
    "ayurpetofficial": "Which dog parent are you?\n\nThe one who checks on him at 2 am, the one with 4,000 photos of him, or the one who sits on the floor because that's where he is. Most of us are all three.\n\nComment your number and tag your co-parent.\n\n#dogsofindia #dogparentsindia #indiedogs #ayurveda #ayurpet"
   },
   "sources": [],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "An Indian man in a white kurta singing into a hairbrush in his living room, his black Labrador lying at his feet. Text: Dog parents Which dog parent are you? (dog care, AyurPet)",
    "A man lying awake at night, his dog beside him. Text: 01 The 2 am checker. Wakes up just to see if he's breathing. He is. He's asleep on your pillow.",
@@ -4162,7 +4162,7 @@
  },
  {
   "day": 12,
-  "date": "2026-11-29",
+  "date": "2027-01-02",
   "post_time_ist": "21:30",
   "title": "Ayurveda's winter habits, for your dog.",
   "kind": "feed",
@@ -4200,8 +4200,8 @@
   "sources": [
    "Charaka Samhita, Sutrasthana 6 (Ritucharya)"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A small dog sitting calmly on a rug in soft morning light. Text: Ayurveda for dogs Ayurveda's winter habits, for your dog. (dog care, AyurPet)",
    "Turmeric, ashwagandha, amla and tulsi in small bowls on linen. Text: Ayurveda says winter is Vata season. Cold, dry and windy. The old texts answer it with warmth, oil and routine.",
@@ -4311,7 +4311,7 @@
  },
  {
   "day": 14,
-  "date": "2026-12-01",
+  "date": "2027-01-04",
   "post_time_ist": "19:00",
   "title": "Upset tummy? Feed this, skip that.",
   "kind": "feed",
@@ -4346,8 +4346,8 @@
    "Merck Veterinary Manual: diarrhoea in dogs",
    "PDSA: upset stomach in dogs"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A Golden Retriever eating from a steel bowl. Text: Tummy trouble Upset tummy? Feed this, skip that. (dog care, AyurPet)",
    "AyurPet teal card. Text: Yes Feed (small, plain meals) Plain rice with boiled chicken, no salt; A spoon of plain curd; Boiled kaddu (pumpkin), mashed; Water, little and often.",
@@ -4359,7 +4359,7 @@
  },
  {
   "day": 14,
-  "date": "2026-12-01",
+  "date": "2026-12-21",
   "post_time_ist": "21:30",
   "title": "December's hidden dangers for dogs.",
   "kind": "feed",
@@ -4396,8 +4396,8 @@
    "ASPCA Animal Poison Control: holiday hazards",
    "PDSA: Christmas dangers for pets"
   ],
-  "status": "HOLD: waiting for Karan's written yes (preview sent 17 Nov 2026)",
-  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts",
+  "status": "READY: Karan's written yes 20 Dec 2026 ('pls post them for the enx 15 days, alterant dats'), posts in the daily run",
+  "note": "full-photo carousel, rendered with social-work/carousels/render.mjs from carousels/wk1118/build.py; no cutouts | 20 Dec: rescheduled from the held Nov plan; Gemini sparkle watermark removed from source photos and slides re-rendered",
   "alt_text": [
    "A Golden Retriever and a ginger cat resting together on a cream rug in a sunlit living room. Text: December December's hidden dangers for dogs. (dog care, AyurPet)",
    "AyurPet teal card. Text: 01 Food Chocolate and advent calendars; Raisins in mince pies and pudding; Sugar-free sweets (xylitol); Cooked bones and fatty leftovers; Alcohol and bread dough.",
