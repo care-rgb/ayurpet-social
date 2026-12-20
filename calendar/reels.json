@@ -2543,8 +2543,10 @@
     "times_ist": {
       "ayurpetofficial": "10:00"
     },
-    "video_urls": {},
-    "cover_url": "",
+    "video_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f2456af8467087256aeb21aec7ad1bf7b3887e4/reels/cooldad/2026-12-21_cool-dad-snub.mp4"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f2456af8467087256aeb21aec7ad1bf7b3887e4/reels/cooldad/2026-12-21_cool-dad-snub_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
