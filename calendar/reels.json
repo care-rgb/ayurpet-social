@@ -2799,8 +2799,8 @@
     "date": "2026-12-26",
     "type": "reel",
     "reel": "kutta-hi-tha",
-    "title": "Kutta hi to tha (Hindi voiceover, no product push)",
-    "status": "HOLD",
+    "title": "Kutta hi to tha (Hindi, animated, no product)",
+    "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial"
@@ -2809,21 +2809,21 @@
       "ayurpetofficial": "13:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/8197514ce86d4c6c1c49dd33366f3568af374582/reels/k/2026-12-26_kutta-hi-tha_in_v2.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/7a55e7ff3ae39954cb9a000f6a91c9e0fc33036d/reels/k/2026-12-26_kutta-hi-tha_in_v3.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/8197514ce86d4c6c1c49dd33366f3568af374582/reels/k/2026-12-26_kutta-hi-tha_in_v2_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/7a55e7ff3ae39954cb9a000f6a91c9e0fc33036d/reels/k/2026-12-26_kutta-hi-tha_in_v3_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/8197514ce86d4c6c1c49dd33366f3568af374582/reels/k/2026-12-26_kutta-hi-tha_in_v2_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/7a55e7ff3ae39954cb9a000f6a91c9e0fc33036d/reels/k/2026-12-26_kutta-hi-tha_in_v3_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
-      "ayurpetofficial": "calendar/captions/2026-12-26_kutta-hi-tha_in_v2.txt"
+      "ayurpetofficial": "calendar/captions/2026-12-26_kutta-hi-tha_in_v3.txt"
     },
     "captions": {
-      "ayurpetofficial": "\"Kutta hi to tha. Doosra le lo.\"\n\nJisne ye suna hai, usse pata hai saat baje darwaze ki taraf dekhna kaisa lagta hai.\n\nAgar tumhara abhi ghar pe hai, aaj usse thoda lamba ghuma lana.\n\nAur agar nahi hai, uska naam neeche likh do. Hum padhenge.\n\n#dogsofindia #doglover #indiandogs #ayurpet"
+      "ayurpetofficial": "Agar kisi ne kabhi kaha ho, kutta hi to tha.\n\nJab ek maa apne bachche ki photo dekhti hai aur phir apne kutte ki, dimaag ke kai hisse dono baar jaagte hain. Pyaar wale hisse.\n(Stoeckel et al., PLOS ONE, 2014)\n\nIsliye ghar itna khaali lagta hai. Aap zyada emotional nahi ho.\n\nUnka naam comment mein likh do. Hum sab padhenge.\n\n#dogsofindia #petloss #doglover #indianpets #ayurpet"
     },
-    "note": "24 Dec remake of the rejected K/refs2412 reel: new script, voiceover, music, SFX and edit. Old file 2026-12-26_kutta-hi-tha_in.mp4 is kept in reels/k but is off the schedule. Turn on the AI label (AI voice and AI-made shots)."
+    "note": "24 Dec v3: rebuilt as a designed social reel (cutout animation plus the paid Flow clips, no product). Older cuts stay in reels/k, off the schedule. Turn on the AI label (AI voice and AI-made shots)."
   },
   {
     "date": "2026-12-26",
