@@ -2678,6 +2678,41 @@
   {
     "date": "2026-12-24",
     "type": "reel",
+    "reel": "dog-choir",
+    "title": "Our dogs recorded a Christmas song",
+    "status": "READY",
+    "accounts": [
+      "ayurpet_global",
+      "ayurpetofficial"
+    ],
+    "times_ist": {
+      "ayurpet_global": "07:00",
+      "ayurpetofficial": "10:00"
+    },
+    "video_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/972d6b94203e6f7c7bae55d5032044441ab52ad8/reels/k/2026-12-24_dog-choir_v3.mp4",
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/972d6b94203e6f7c7bae55d5032044441ab52ad8/reels/k/2026-12-24_dog-choir_v3.mp4"
+    },
+    "cover_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/972d6b94203e6f7c7bae55d5032044441ab52ad8/reels/k/2026-12-24_dog-choir_v3_cover.jpg",
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/972d6b94203e6f7c7bae55d5032044441ab52ad8/reels/k/2026-12-24_dog-choir_v3_cover.jpg"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/972d6b94203e6f7c7bae55d5032044441ab52ad8/reels/k/2026-12-24_dog-choir_v3_cover.jpg",
+    "collaborators": [],
+    "user_tags": [],
+    "captions_files": {
+      "ayurpet_global": "calendar/captions/2026-12-24_dog-choir_gl.txt",
+      "ayurpetofficial": "calendar/captions/2026-12-24_dog-choir_in.txt"
+    },
+    "captions": {
+      "ayurpet_global": "Sound on. They rehearsed for this (they did not) 🔊\n\nWhat's in their stocking: a Himalayan yak chew, up to 6 hours of quiet per chew.\n\nWhich one is your dog, soprano or bass?\n\n#dogmom #christmasdog #singingdogs #dogstocking #dogsofinstagram",
+      "ayurpetofficial": "Sound on. They rehearsed for this (they did not) 🔊\n\nWhat's in their stocking: a Himalayan yak chew, up to 6 hours of quiet per chew.\n\nWhich one is your dog, soprano or bass?\n\n#dogsofindia #christmasdog #singingdogs #dogparentsindia #dogsofinstagram"
+    },
+    "note": "Karan 24 Dec: post on both pages, no tags, different times before noon. Global goes in the 07:00 daily slot; India 10:00 goes through a one-time cloud run."
+  },
+  {
+    "date": "2026-12-24",
+    "type": "reel",
     "reel": "bathroom-peechha",
     "title": "Dog bathroom tak peechha kyun karta hai (Hindi, animated)",
     "status": "READY",
