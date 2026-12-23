@@ -2739,7 +2739,7 @@
     "date": "2026-12-25",
     "type": "reel",
     "reel": "gali-security",
-    "title": "Gali ki security vs kabadiwala (Hindi voiceover)",
+    "title": "Gali ke dogs kabadi wale ko dekhte hi paagal kyun (Hindi, animated)",
     "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
@@ -2749,21 +2749,21 @@
       "ayurpetofficial": "13:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/8197514ce86d4c6c1c49dd33366f3568af374582/reels/k/2026-12-25_gali-security_in_v2.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/e31817e37b36fde27c627d47e9fb3d377ad257fc/reels/k/2026-12-25_gali-security_in_v3.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/8197514ce86d4c6c1c49dd33366f3568af374582/reels/k/2026-12-25_gali-security_in_v2_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/e31817e37b36fde27c627d47e9fb3d377ad257fc/reels/k/2026-12-25_gali-security_in_v3_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/8197514ce86d4c6c1c49dd33366f3568af374582/reels/k/2026-12-25_gali-security_in_v2_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/e31817e37b36fde27c627d47e9fb3d377ad257fc/reels/k/2026-12-25_gali-security_in_v3_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
-      "ayurpetofficial": "calendar/captions/2026-12-25_gali-security_in_v2.txt"
+      "ayurpetofficial": "calendar/captions/2026-12-25_gali-security_in_v3.txt"
     },
     "captions": {
-      "ayurpetofficial": "Doodhwala aaye, so rahe hain. Akhbar wala aaye, ek aankh khuli.\n\nKabadiwala aaye? Poori team duty par.\n\nPhir ek din kabadiwale ne jeb se biscuit nikala, aur security ka system hi hil gaya.\n\nAapki gali ki security ka naam kya hai? Neeche likho, sabko salaam.\n\nUs dost ko bhejo jiski gali mein bhi yahi team hai.\n\n#indiedog #streetdogsofindia #dogsofindia #ayurpet"
+      "ayurpetofficial": "Doodh wala aaye, entry free. Akhbaar wala aaye, bas ek aankh khulti hai. Kabadi wala aaye, poori gali on duty.\n\nKyunki uske bore mein pachaas gharon ka samaan hai. Matlab ek aadmi aur pachaas khushboo. Security team ke liye itna kaafi hai.\n\nSalary zero. Chhutti kabhi nahi. Rishwat sirf ek biscuit.\n\nAapki gali ki team ka boss kaun hai? Naam comment karo.\n\n#indiedogs #streetdogsofindia #galikedogs #doglovers #ayurpet"
     },
-    "note": "24 Dec remake of the rejected K/refs2412 reel: new script, voiceover, music, SFX and edit. Old file 2026-12-25_gali-security_in.mp4 is kept in reels/k but is off the schedule. Turn on the AI label (AI voice and AI-made shots)."
+    "note": "24 Dec v3: rebuilt as a designed social reel (cutout animation plus the paid Flow lane clips, no product). Older cuts stay in reels/k, off the schedule. Turn on the AI label (AI voice and AI-made shots)."
   },
   {
     "date": "2026-12-25",
