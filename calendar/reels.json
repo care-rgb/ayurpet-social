@@ -3191,7 +3191,7 @@
     "note": "24 Dec v3: Western version of the street dog reel, designed cutout animation, no product. Turn on the AI label (AI voice and AI-made shots)."
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-31",
     "type": "reel",
     "series": "Trial reels Dec",
     "reel": "trial-gg-paw-licking-en",
@@ -3212,10 +3212,10 @@
     "trial": "MANUAL",
     "facebook": false,
     "source": "Ads session cut N_V5_en, 24 Dec 2026 evening (same cut the ads run)",
-    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST. Video swapped 24 Dec night to the newest cut (product-use scene, Human grade end card)."
+    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST. Video swapped 24 Dec night to the newest cut (product-use scene, Human grade end card). Moved from 2026-12-25 on 24 Dec night: Karan wanted CoolCalm+ first and the rest pushed back."
   },
   {
-    "date": "2026-12-25",
+    "date": "2027-01-01",
     "type": "reel",
     "series": "Trial reels Dec",
     "reel": "trial-gg-paw-licking-hi",
@@ -3236,7 +3236,7 @@
     "trial": "MANUAL",
     "facebook": false,
     "source": "Ads session cut N_V5_hi, 24 Dec 2026 evening (same cut the ads run)",
-    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST. Video swapped 24 Dec night to the newest cut (product-use scene, Human grade end card)."
+    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST. Video swapped 24 Dec night to the newest cut (product-use scene, Human grade end card). Moved from 2026-12-25 on 24 Dec night: Karan wanted CoolCalm+ first and the rest pushed back."
   },
   {
     "date": "2026-12-26",
@@ -3420,15 +3420,15 @@
       "ayurpetofficial"
     ],
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/866b17d01a08b737245ecd0a99523b7163f2013d/reels/2026-12-29_trial-gg-paw-licking-in.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae936d6d30a9e64a7c0e8fd9acd83aaca7eb22b3/reels/2026-12-29_trial-gg-paw-licking-in_v2.mp4"
     },
     "captions": {
       "ayurpetofficial": "Next time you see that paw licking, don't scold them. Look at the gut.\n\nPaws, skin, ears. When the tummy is off, it can show up everywhere else.\n\nGoodGut+ is ten Ayurvedic herbs, human grade, in drops. Just a few on dinner.\n\nDoes your dog do this at night too? 🐾\n\n#AyurPet #ItchyDog #DogParentsIndia #DogGutHealth"
     },
     "trial": "MANUAL",
     "facebook": false,
-    "source": "Drive 1lOs_Eh8L9sc1y7fDOitH5ft9USFgIBTX (Winning Ad Replications 24 Dec 2026)",
-    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST."
+    "source": "Ads session cut N_V5_in, 24 Dec 2026 evening",
+    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST. Video swapped 24 Dec night to the newest cut (product-use scene, Human grade end card)."
   },
   {
     "date": "2026-12-30",
@@ -3561,5 +3561,77 @@
       "ayurpetofficial": "Ek yak chew diya aur woh doosre kamre mein shift ho gaya.\n\nHimalaya ka doodh, chutki bhar namak, aur nimbu. Bas itna hi hai usmein.\n\nJab chhota tukda bache, usse le lo. Microwave karo, poora thanda hone do, aur woh phool ke puff ban jaata hai. Matlab woh aapko do baar chhodega.\n\nJab woh chabaye, paas baitho. Usko farak nahi padega.\n\nAapka dog aapse zyada kisse pyaar karta hai? Sach batana.\n\n#yakchew #dogsofindia #indiandogs #ayurpet"
     },
     "note": "Karan 24 Dec: the earlier real-footage yak reel was good enough, post it as a trial reel as well. Extra to the animated v3, which stays. Turn on the AI label (AI voice). Moved from 2027-01-02 on 24 Dec: Karan wants every trial reel out by 31 Dec."
+  },
+  {
+    "date": "2026-12-25",
+    "type": "reel",
+    "series": "Trial reels Dec",
+    "reel": "trial-cc-daisies-en",
+    "title": "CoolCalm+ doorbell to daisies (EN, animated)",
+    "status": "TRIAL-READY",
+    "times_ist": {
+      "ayurpet_global": "21:00"
+    },
+    "accounts": [
+      "ayurpet_global"
+    ],
+    "video_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae936d6d30a9e64a7c0e8fd9acd83aaca7eb22b3/reels/2026-12-25_trial-cc-daisies-en.mp4"
+    },
+    "captions": {
+      "ayurpet_global": "Your dog isn't bad at walks. They're on guard the whole way.\n\nAnother dog barks, and they're off. It's fear, and it's tiring for both of you.\n\nCoolCalm+ is ashwagandha, L-theanine, Brahmi and chamomile, in drops on dinner. Give it time. Every dog gets there at their own pace.\n\nWhat's the one thing yours can't walk past? 🐾\n\n#AyurPet #ReactiveDog #AnxiousDog #Ashwagandha"
+    },
+    "trial": "MANUAL",
+    "facebook": false,
+    "source": "Ads session cut N_V4_en, 24 Dec 2026 evening",
+    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec night: CoolCalm+ goes out 25 Dec, the rest pushed back, 2 reels a day per page, 3 at most. TRIAL-READY: the AyurPet Trial Reel routine posts it at 21:00 IST."
+  },
+  {
+    "date": "2026-12-25",
+    "type": "reel",
+    "series": "Trial reels Dec",
+    "reel": "trial-cc-daisies-hi",
+    "title": "CoolCalm+ doorbell to daisies (Hinglish, animated)",
+    "status": "TRIAL-READY",
+    "times_ist": {
+      "ayurpetofficial": "21:00"
+    },
+    "accounts": [
+      "ayurpetofficial"
+    ],
+    "video_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae936d6d30a9e64a7c0e8fd9acd83aaca7eb22b3/reels/2026-12-25_trial-cc-daisies-hi.mp4"
+    },
+    "captions": {
+      "ayurpetofficial": "Doosra dog bhaunka, aur aapka haath kheench ke le gaya. Har walk ka yahi scene? 😅\n\nGussa nahi hai woh. Darr hai.\n\nCoolCalm+ mein ashwagandha, L-theanine, brahmi aur chamomile. Khaane mein bas kuch drops, aur thoda sabr.\n\nWalk pe aapke wale ko sabse zyada kya darata hai? Batao 👇\n\n#AyurPet #ReactiveDog #DogParentsIndia #Ashwagandha"
+    },
+    "trial": "MANUAL",
+    "facebook": false,
+    "source": "Ads session cut N_V4_hi, 24 Dec 2026 evening",
+    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec night: CoolCalm+ goes out 25 Dec, the rest pushed back, 2 reels a day per page, 3 at most. TRIAL-READY: the AyurPet Trial Reel routine posts it at 21:00 IST."
+  },
+  {
+    "date": "2027-01-03",
+    "type": "reel",
+    "series": "Trial reels Dec",
+    "reel": "trial-cc-daisies-in",
+    "title": "CoolCalm+ doorbell to daisies (Indian English, animated)",
+    "status": "TRIAL-READY",
+    "times_ist": {
+      "ayurpetofficial": "21:00"
+    },
+    "accounts": [
+      "ayurpetofficial"
+    ],
+    "video_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae936d6d30a9e64a7c0e8fd9acd83aaca7eb22b3/reels/2027-01-03_trial-cc-daisies-in.mp4"
+    },
+    "captions": {
+      "ayurpetofficial": "Picture a walk with a loose leash. 🌼\n\nNo lunging, no scanning the street, just a nose in the daisies.\n\nCoolCalm+ brings together ashwagandha, L-theanine, Brahmi and chamomile in drops you add to dinner. It's a daily habit, not a quick switch.\n\nWho's your walking buddy? Tell us their name.\n\n#AyurPet #AnxiousDog #DogParents #Ashwagandha"
+    },
+    "trial": "MANUAL",
+    "facebook": false,
+    "source": "Ads session cut N_V4_in, 24 Dec 2026 evening",
+    "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec night: CoolCalm+ goes out 25 Dec, the rest pushed back, 2 reels a day per page, 3 at most. TRIAL-READY: the AyurPet Trial Reel routine posts it at 21:00 IST."
   }
 ]
