@@ -3501,5 +3501,65 @@
     "facebook": false,
     "source": "Drive 1LWmyD9CsMgJFGKI0mNJcXAj2VKtpgCZq (Winning Ad Replications 24 Dec 2026)",
     "note": "Trial reel, graduation MANUAL. Karan asked 24 Dec: one a day per page as trial reels. Status is TRIAL-READY on purpose so the Reel Post routine skips it; the AyurPet Trial Reel routine posts it at 21:00 IST."
+  },
+  {
+    "date": "2027-01-01",
+    "type": "reel",
+    "reel": "yak-chews-real-en",
+    "title": "My dog left me for a yak chew (English, real footage)",
+    "status": "READY",
+    "trial": "SS_PERFORMANCE",
+    "accounts": [
+      "ayurpet_global"
+    ],
+    "times_ist": {
+      "ayurpet_global": "19:00"
+    },
+    "video_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/bd4ff98c10dcb474110a1672763294549138a1e6/reels/k/2026-12-26_yak-chews-explained_gl_v2.mp4"
+    },
+    "cover_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/bd4ff98c10dcb474110a1672763294549138a1e6/reels/k/2026-12-26_yak-chews-explained_gl_v2_cover.jpg"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/bd4ff98c10dcb474110a1672763294549138a1e6/reels/k/2026-12-26_yak-chews-explained_gl_v2_cover.jpg",
+    "collaborators": [],
+    "user_tags": [],
+    "captions_files": {
+      "ayurpet_global": "calendar/captions/2026-12-26_yak-chews-explained_gl_v2.txt"
+    },
+    "captions": {
+      "ayurpet_global": "I gave him one yak chew and he moved out. To the other room.\n\nIt's milk from the Himalayas, a pinch of salt, and lime.\n\nWhen it gets down to a small stub, take it off him. Microwave it, let it cool completely, and it turns into a puff. So he leaves you twice.\n\nAlways sit with him while he chews. He won't mind. He won't notice.\n\nWho does your dog love more than you?\n\n#yakchew #dogsofinstagram #dogtreats #ayurpet"
+    },
+    "note": "Karan 24 Dec: the earlier real-footage yak reel was good enough, post it as a trial reel as well. Extra to the animated v3, which stays. Turn on the AI label (AI voice)."
+  },
+  {
+    "date": "2027-01-02",
+    "type": "reel",
+    "reel": "yak-chews-real-hi",
+    "title": "Mera dog mujhe chhod ke chala gaya (Hindi, real footage)",
+    "status": "READY",
+    "trial": "SS_PERFORMANCE",
+    "accounts": [
+      "ayurpetofficial"
+    ],
+    "times_ist": {
+      "ayurpetofficial": "13:00"
+    },
+    "video_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/bd4ff98c10dcb474110a1672763294549138a1e6/reels/k/2026-12-27_yak-chews-hi_in_v2.mp4"
+    },
+    "cover_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/bd4ff98c10dcb474110a1672763294549138a1e6/reels/k/2026-12-27_yak-chews-hi_in_v2_cover.jpg"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/bd4ff98c10dcb474110a1672763294549138a1e6/reels/k/2026-12-27_yak-chews-hi_in_v2_cover.jpg",
+    "collaborators": [],
+    "user_tags": [],
+    "captions_files": {
+      "ayurpetofficial": "calendar/captions/2026-12-27_yak-chews-hi_in_v2.txt"
+    },
+    "captions": {
+      "ayurpetofficial": "Ek yak chew diya aur woh doosre kamre mein shift ho gaya.\n\nHimalaya ka doodh, chutki bhar namak, aur nimbu. Bas itna hi hai usmein.\n\nJab chhota tukda bache, usse le lo. Microwave karo, poora thanda hone do, aur woh phool ke puff ban jaata hai. Matlab woh aapko do baar chhodega.\n\nJab woh chabaye, paas baitho. Usko farak nahi padega.\n\nAapka dog aapse zyada kisse pyaar karta hai? Sach batana.\n\n#yakchew #dogsofindia #indiandogs #ayurpet"
+    },
+    "note": "Karan 24 Dec: the earlier real-footage yak reel was good enough, post it as a trial reel as well. Extra to the animated v3, which stays. Turn on the AI label (AI voice)."
   }
 ]
