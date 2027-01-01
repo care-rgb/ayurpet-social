@@ -4301,47 +4301,11 @@
     "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
   },
   {
-    "date": "2027-01-09",
+    "date": "2027-01-10",
     "type": "reel",
     "reel": "he-tried-a-fork",
     "title": "8:05 pm. He tried a fork.",
-    "status": "HOLD",
-    "trial": "SS_PERFORMANCE",
-    "accounts": [
-      "ayurpetofficial",
-      "ayurpet_global"
-    ],
-    "times_ist": {
-      "ayurpetofficial": "19:00",
-      "ayurpet_global": "19:00"
-    },
-    "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-09_he-tried-a-fork_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-09_he-tried-a-fork_v1.mp4"
-    },
-    "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-09_he-tried-a-fork_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-09_he-tried-a-fork_v1_cover.jpg"
-    },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-09_he-tried-a-fork_v1_cover.jpg",
-    "collaborators": [],
-    "user_tags": [],
-    "captions_files": {
-      "ayurpetofficial": "calendar/captions/2027-01-09_he-tried-a-fork_in_v1.txt",
-      "ayurpet_global": "calendar/captions/2027-01-09_he-tried-a-fork_gl_v1.txt"
-    },
-    "captions": {
-      "ayurpetofficial": "Five minutes into the date, he tried a fork.\n\nShe went to the salon for this.\n\nWhich one is your dog at dinner, the Poodle or the Golden?\n\n#poodle #goldenretriever #funnydogs #dogmemes #dogsofinstagram",
-      "ayurpet_global": "Five minutes into the date, he tried a fork.\n\nShe went to the salon for this.\n\nWhich one is your dog at dinner, the Poodle or the Golden?\n\n#poodle #goldenretriever #funnydogs #dogmemes #dogsofinstagram"
-    },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
-  },
-  {
-    "date": "2027-01-10",
-    "type": "reel",
-    "reel": "stop-petting-here",
-    "title": "Stop petting your dog here",
-    "status": "HOLD",
+    "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial",
@@ -4352,32 +4316,32 @@
       "ayurpet_global": "13:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_stop-petting-here_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_stop-petting-here_v1.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_he-tried-a-fork_v2.mp4",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_he-tried-a-fork_v2.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_stop-petting-here_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_stop-petting-here_v1_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_he-tried-a-fork_v2_cover.jpg",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_he-tried-a-fork_v2_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_stop-petting-here_v1_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_he-tried-a-fork_v2_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
-      "ayurpetofficial": "calendar/captions/2027-01-10_stop-petting-here_in_v1.txt",
-      "ayurpet_global": "calendar/captions/2027-01-10_stop-petting-here_gl_v1.txt"
+      "ayurpetofficial": "calendar/captions/2027-01-09_he-tried-a-fork_in_v1.txt",
+      "ayurpet_global": "calendar/captions/2027-01-09_he-tried-a-fork_gl_v1.txt"
     },
     "captions": {
-      "ayurpetofficial": "Most of us go straight for the top of the head. Try this tonight.\n\nA hand coming down from above is a lot. Go for the side of the neck, under the chin, or the chest. Then stop and wait. If he nudges you, that's a yes.\n\nWhere does yours melt?\n\n#dogbehavior #doglanguage #dogtips #dogsofinstagram #dogmom",
-      "ayurpet_global": "Most of us go straight for the top of the head. Try this tonight.\n\nA hand coming down from above is a lot. Go for the side of the neck, under the chin, or the chest. Then stop and wait. If he nudges you, that's a yes.\n\nWhere does yours melt?\n\n#dogbehavior #doglanguage #dogtips #dogsofinstagram #dogmom"
+      "ayurpetofficial": "Five minutes into the date, he tried a fork.\n\nShe went to the salon for this.\n\nWhich one is your dog at dinner, the Poodle or the Golden?\n\n#poodle #goldenretriever #funnydogs #dogmemes #dogsofinstagram",
+      "ayurpet_global": "Five minutes into the date, he tried a fork.\n\nShe went to the salon for this.\n\nWhich one is your dog at dinner, the Poodle or the Golden?\n\n#poodle #goldenretriever #funnydogs #dogmemes #dogsofinstagram"
     },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
   },
   {
     "date": "2027-01-10",
     "type": "reel",
-    "reel": "let-him-sniff",
-    "title": "Stop pulling him away",
-    "status": "HOLD",
+    "reel": "stop-petting-here",
+    "title": "Stop petting your dog here",
+    "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial",
@@ -4388,14 +4352,50 @@
       "ayurpet_global": "19:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_let-him-sniff_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_let-him-sniff_v1.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_stop-petting-here_v2.mp4",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_stop-petting-here_v2.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_let-him-sniff_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_let-him-sniff_v1_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_stop-petting-here_v2_cover.jpg",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_stop-petting-here_v2_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-10_let-him-sniff_v1_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-10_stop-petting-here_v2_cover.jpg",
+    "collaborators": [],
+    "user_tags": [],
+    "captions_files": {
+      "ayurpetofficial": "calendar/captions/2027-01-10_stop-petting-here_in_v1.txt",
+      "ayurpet_global": "calendar/captions/2027-01-10_stop-petting-here_gl_v1.txt"
+    },
+    "captions": {
+      "ayurpetofficial": "Most of us go straight for the top of the head. Try this tonight.\n\nA hand coming down from above is a lot. Go for the side of the neck, under the chin, or the chest. Then stop and wait. If he nudges you, that's a yes.\n\nWhere does yours melt?\n\n#dogbehavior #doglanguage #dogtips #dogsofinstagram #dogmom",
+      "ayurpet_global": "Most of us go straight for the top of the head. Try this tonight.\n\nA hand coming down from above is a lot. Go for the side of the neck, under the chin, or the chest. Then stop and wait. If he nudges you, that's a yes.\n\nWhere does yours melt?\n\n#dogbehavior #doglanguage #dogtips #dogsofinstagram #dogmom"
+    },
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
+  },
+  {
+    "date": "2027-01-11",
+    "type": "reel",
+    "reel": "let-him-sniff",
+    "title": "Stop pulling him away",
+    "status": "READY",
+    "trial": "SS_PERFORMANCE",
+    "accounts": [
+      "ayurpetofficial",
+      "ayurpet_global"
+    ],
+    "times_ist": {
+      "ayurpetofficial": "13:00",
+      "ayurpet_global": "13:00"
+    },
+    "video_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-11_let-him-sniff_v2.mp4",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-11_let-him-sniff_v2.mp4"
+    },
+    "cover_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-11_let-him-sniff_v2_cover.jpg",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-11_let-him-sniff_v2_cover.jpg"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/ae2359e4195b04b712b082cc5fbfbc284e951aba/reels/k/2027-01-11_let-him-sniff_v2_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
@@ -4406,7 +4406,7 @@
       "ayurpetofficial": "That lamppost is his morning paper and you just closed it.\n\nHe was finding out who passed, how long ago, and how they were feeling. Try two words tomorrow. Go sniff. Count to thirty.\n\nWho do you know that power walks their dog? Send it to them.\n\n#dogwalk #dogbehavior #dogfacts #dogsofinstagram #dogtraining",
       "ayurpet_global": "That lamppost is his morning paper and you just closed it.\n\nHe was finding out who passed, how long ago, and how they were feeling. Try two words tomorrow. Go sniff. Count to thirty.\n\nWho do you know that power walks their dog? Send it to them.\n\n#dogwalk #dogbehavior #dogfacts #dogsofinstagram #dogtraining"
     },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
   },
   {
     "date": "2027-01-08",
