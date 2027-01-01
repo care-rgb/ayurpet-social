@@ -3669,7 +3669,7 @@
     "type": "reel",
     "reel": "belly-up-sleep",
     "title": "Paws up, belly out: what it means",
-    "status": "HOLD",
+    "status": "POSTED",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial",
@@ -3698,14 +3698,74 @@
       "ayurpetofficial": "If your dog sleeps like this, take it as a compliment.\n\nHer belly is the one place she can't protect. She only turns it up in a house where nothing has ever hurt her. The cool air helps too.\n\nSo how does yours sleep? Paws up, curled like a croissant, or on your pillow?\n\n#dogsofinstagram #dogsleep #dogbehavior #dogmom #dogfacts",
       "ayurpet_global": "If your dog sleeps like this, take it as a compliment.\n\nHer belly is the one place she can't protect. She only turns it up in a house where nothing has ever hurt her. The cool air helps too.\n\nSo how does yours sleep? Paws up, curled like a croissant, or on your pillow?\n\n#dogsofinstagram #dogsleep #dogbehavior #dogmom #dogfacts"
     },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
+    "note": "Posted 1 Jan 2027 13:00 as trial. Karan: it has traction, leave it up. ayurpetofficial https://www.instagram.com/reel/DhpRr57IqQk/ | ayurpet_global https://www.instagram.com/reel/DhpR4-eCufx/"
   },
   {
     "date": "2027-01-01",
     "type": "reel",
     "reel": "papa-ka-sheru",
     "title": "Papa: yeh yahan nahi rahega",
-    "status": "HOLD",
+    "status": "READY",
+    "trial": "SS_PERFORMANCE",
+    "accounts": [
+      "ayurpet_global"
+    ],
+    "times_ist": {
+      "ayurpet_global": "19:00"
+    },
+    "video_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_papa-ka-sheru_v2.mp4"
+    },
+    "cover_urls": {
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_papa-ka-sheru_v2_cover.jpg"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_papa-ka-sheru_v2_cover.jpg",
+    "collaborators": [],
+    "user_tags": [],
+    "captions_files": {
+      "ayurpet_global": "calendar/captions/2027-01-01_papa-ka-sheru_gl_v1.txt"
+    },
+    "captions": {
+      "ayurpet_global": "Yeh yahan nahi rahega. Bas. Papa ne bola tha.\n\nAb Sheru kamre mein sota hai aur bete ko bahar bhej diya hai.\n\nAapke ghar mein kisne sabse pehle mana kiya tha, aur ab kaun usse roti khilata hai? Tag kar do unhe.\n\n#dogsofindia #indiandogs #desifamily #doglover #puppylove"
+    },
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
+  },
+  {
+    "date": "2027-01-02",
+    "type": "reel",
+    "reel": "papa-ka-sheru",
+    "title": "Papa: yeh yahan nahi rahega",
+    "status": "READY",
+    "trial": "SS_PERFORMANCE",
+    "accounts": [
+      "ayurpetofficial"
+    ],
+    "times_ist": {
+      "ayurpetofficial": "13:00"
+    },
+    "video_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_papa-ka-sheru_v2.mp4"
+    },
+    "cover_urls": {
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_papa-ka-sheru_v2_cover.jpg"
+    },
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_papa-ka-sheru_v2_cover.jpg",
+    "collaborators": [],
+    "user_tags": [],
+    "captions_files": {
+      "ayurpetofficial": "calendar/captions/2027-01-01_papa-ka-sheru_in_v1.txt"
+    },
+    "captions": {
+      "ayurpetofficial": "Yeh yahan nahi rahega. Bas. Papa ne bola tha.\n\nAb Sheru kamre mein sota hai aur bete ko bahar bhej diya hai.\n\nAapke ghar mein kisne sabse pehle mana kiya tha, aur ab kaun usse roti khilata hai? Tag kar do unhe.\n\n#dogsofindia #indiandogs #desifamily #doglover #puppylove"
+    },
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
+  },
+  {
+    "date": "2027-01-02",
+    "type": "reel",
+    "reel": "not-a-high-five",
+    "title": "It was never a high five",
+    "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial",
@@ -3716,50 +3776,14 @@
       "ayurpet_global": "19:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-01_papa-ka-sheru_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-01_papa-ka-sheru_v1.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_not-a-high-five_v2.mp4",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_not-a-high-five_v2.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-01_papa-ka-sheru_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-01_papa-ka-sheru_v1_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_not-a-high-five_v2_cover.jpg",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_not-a-high-five_v2_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-01_papa-ka-sheru_v1_cover.jpg",
-    "collaborators": [],
-    "user_tags": [],
-    "captions_files": {
-      "ayurpetofficial": "calendar/captions/2027-01-01_papa-ka-sheru_in_v1.txt",
-      "ayurpet_global": "calendar/captions/2027-01-01_papa-ka-sheru_gl_v1.txt"
-    },
-    "captions": {
-      "ayurpetofficial": "Yeh yahan nahi rahega. Bas. Papa ne bola tha.\n\nAb Sheru kamre mein sota hai aur bete ko bahar bhej diya hai.\n\nAapke ghar mein kisne sabse pehle mana kiya tha, aur ab kaun usse roti khilata hai? Tag kar do unhe.\n\n#dogsofindia #indiandogs #desifamily #doglover #puppylove",
-      "ayurpet_global": "Yeh yahan nahi rahega. Bas. Papa ne bola tha.\n\nAb Sheru kamre mein sota hai aur bete ko bahar bhej diya hai.\n\nAapke ghar mein kisne sabse pehle mana kiya tha, aur ab kaun usse roti khilata hai? Tag kar do unhe.\n\n#dogsofindia #indiandogs #desifamily #doglover #puppylove"
-    },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
-  },
-  {
-    "date": "2027-01-02",
-    "type": "reel",
-    "reel": "not-a-high-five",
-    "title": "It was never a high five",
-    "status": "HOLD",
-    "trial": "SS_PERFORMANCE",
-    "accounts": [
-      "ayurpetofficial",
-      "ayurpet_global"
-    ],
-    "times_ist": {
-      "ayurpetofficial": "13:00",
-      "ayurpet_global": "13:00"
-    },
-    "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-02_not-a-high-five_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-02_not-a-high-five_v1.mp4"
-    },
-    "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-02_not-a-high-five_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-02_not-a-high-five_v1_cover.jpg"
-    },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-02_not-a-high-five_v1_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-02_not-a-high-five_v2_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
@@ -3770,7 +3794,7 @@
       "ayurpetofficial": "It was never a high five. He learned that push before he could see.\n\nPush with the paw, and milk comes. That was his whole world for two weeks. Now you stop petting him, and the paw comes out again.\n\nWhich paw does yours use, left or right?\n\n#puppylove #dogfacts #dogbehavior #dogsofinstagram #dogdad",
       "ayurpet_global": "It was never a high five. He learned that push before he could see.\n\nPush with the paw, and milk comes. That was his whole world for two weeks. Now you stop petting him, and the paw comes out again.\n\nWhich paw does yours use, left or right?\n\n#puppylove #dogfacts #dogbehavior #dogsofinstagram #dogdad"
     },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
   },
   {
     "date": "2027-01-02",
@@ -3881,11 +3905,11 @@
     "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
   },
   {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "type": "reel",
     "reel": "sock-thief",
     "title": "She never wanted the sock",
-    "status": "HOLD",
+    "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial",
@@ -3896,14 +3920,14 @@
       "ayurpet_global": "13:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_sock-thief_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_sock-thief_v1.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_sock-thief_v2.mp4",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_sock-thief_v2.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_sock-thief_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_sock-thief_v1_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_sock-thief_v2_cover.jpg",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_sock-thief_v2_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_sock-thief_v1_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_sock-thief_v2_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
@@ -3914,14 +3938,14 @@
       "ayurpetofficial": "She never wanted the sock. She wanted you to look up.\n\nIt smells like you, it starts a chase, and it gets you off your phone in two seconds. Honestly, it's a very good plan.\n\nWhat does yours steal? Socks, slippers, something worse?\n\n#dogsofinstagram #dogbehavior #sockthief #dogmom #funnydogs",
       "ayurpet_global": "She never wanted the sock. She wanted you to look up.\n\nIt smells like you, it starts a chase, and it gets you off your phone in two seconds. Honestly, it's a very good plan.\n\nWhat does yours steal? Socks, slippers, something worse?\n\n#dogsofinstagram #dogbehavior #sockthief #dogmom #funnydogs"
     },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
   },
   {
-    "date": "2027-01-04",
+    "date": "2027-01-03",
     "type": "reel",
     "reel": "chips-kisne-khaye",
     "title": "Mere chips kisne khaye?",
-    "status": "HOLD",
+    "status": "READY",
     "trial": "SS_PERFORMANCE",
     "accounts": [
       "ayurpetofficial",
@@ -3932,14 +3956,14 @@
       "ayurpet_global": "19:00"
     },
     "video_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_chips-kisne-khaye_v1.mp4",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_chips-kisne-khaye_v1.mp4"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_chips-kisne-khaye_v2.mp4",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_chips-kisne-khaye_v2.mp4"
     },
     "cover_urls": {
-      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_chips-kisne-khaye_v1_cover.jpg",
-      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_chips-kisne-khaye_v1_cover.jpg"
+      "ayurpetofficial": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_chips-kisne-khaye_v2_cover.jpg",
+      "ayurpet_global": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_chips-kisne-khaye_v2_cover.jpg"
     },
-    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/4f9d90dd326c69d118f7405ee5cfd1a6a796ee3e/reels/k/2027-01-04_chips-kisne-khaye_v1_cover.jpg",
+    "cover_url": "https://raw.githubusercontent.com/care-rgb/ayurpet-social/27d4b77f3ab208c98743f8006cb5be35b31da861/reels/k/2027-01-03_chips-kisne-khaye_v2_cover.jpg",
     "collaborators": [],
     "user_tags": [],
     "captions_files": {
@@ -3950,7 +3974,7 @@
       "ayurpetofficial": "Mere chips kisne khaye? Jawab dene se pehle muh toh ponch leta.\n\nDadi ka naam lene mein ek second nahi laga isko.\n\nAapke ghar mein kiska naam lagta hai jab dibba khaali milta hai?\n\n#labrador #dogsofindia #funnydogs #dogmemes #desidog",
       "ayurpet_global": "Mere chips kisne khaye? Jawab dene se pehle muh toh ponch leta.\n\nDadi ka naam lene mein ek second nahi laga isko.\n\nAapke ghar mein kiska naam lagta hai jab dibba khaali milta hai?\n\n#labrador #dogsofindia #funnydogs #dogmemes #desidog"
     },
-    "note": "HOLD 1 Jan: Karan rejected this cut (animation, edit, ending). Being remade. Do not post. Reference remake batch, 1 to 11 Jan. Trial reel on both accounts."
+    "note": "Remade 1 Jan 2027 (v2 video and cover). Trial reel."
   },
   {
     "date": "2027-01-05",
